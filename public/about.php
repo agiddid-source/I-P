@@ -66,7 +66,7 @@ include ROOT_PATH . '/components/public/header.php';
                     </div>
 
                     <div class="bg-canvas rounded-xl p-5">
-                        <div class="w-10 h-10 rounded-lg bg-emerald-50 text-accent flex items-center justify-center mb-4">
+                        <div class="w-10 h-10 rounded-lg bg-accent-light text-accent flex items-center justify-center mb-4">
                             <i class="fa-solid fa-book-open"></i>
                         </div>
                         <h3 class="font-semibold text-gray-900">Understand</h3>
@@ -76,7 +76,7 @@ include ROOT_PATH . '/components/public/header.php';
                     </div>
 
                     <div class="bg-canvas rounded-xl p-5">
-                        <div class="w-10 h-10 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center mb-4">
+                        <div class="w-10 h-10 rounded-lg bg-brand/10 text-brand flex items-center justify-center mb-4">
                             <i class="fa-solid fa-chart-pie"></i>
                         </div>
                         <h3 class="font-semibold text-gray-900">Monitor</h3>
@@ -127,7 +127,7 @@ include ROOT_PATH . '/components/public/header.php';
                 </article>
 
                 <article class="border border-gray-200 rounded-xl p-6">
-                    <div class="w-11 h-11 rounded-lg bg-emerald-50 text-accent flex items-center justify-center mb-5">
+                    <div class="w-11 h-11 rounded-lg bg-accent-light text-accent flex items-center justify-center mb-5">
                         <i class="fa-solid fa-scale-balanced text-lg"></i>
                     </div>
                     <h3 class="font-bold text-gray-900 mb-2">Informed decisions</h3>
@@ -138,7 +138,7 @@ include ROOT_PATH . '/components/public/header.php';
                 </article>
 
                 <article class="border border-gray-200 rounded-xl p-6">
-                    <div class="w-11 h-11 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center mb-5">
+                    <div class="w-11 h-11 rounded-lg bg-brand/10 text-brand flex items-center justify-center mb-5">
                         <i class="fa-solid fa-list-check text-lg"></i>
                     </div>
                     <h3 class="font-bold text-gray-900 mb-2">Visibility</h3>
