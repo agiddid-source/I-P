@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../config/app.php';
 
@@ -110,7 +109,7 @@ include __DIR__ . '/../components/shared/head.php';
                 <div class="mt-5 flex flex-col gap-4 sm:flex-row sm:items-start sm:justify-between">
                     <div>
                         <div class="flex flex-wrap items-center gap-2">
-                            <span class="rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-semibold text-emerald-700">
+                            <span class="rounded-full bg-accent-light px-2.5 py-1 text-xs font-semibold text-accent-dark">
                                 <?= htmlspecialchars($holding['status']) ?>
                             </span>
                             <span class="text-xs text-gray-400"><?= htmlspecialchars($holding['id']) ?></span>
@@ -158,7 +157,7 @@ include __DIR__ . '/../components/shared/head.php';
 
                     <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
                         <p class="text-sm font-medium text-gray-500">Illustrative gain / loss</p>
-                        <p class="mt-3 text-2xl font-bold <?= $gain >= 0 ? 'text-emerald-700' : 'text-red-700' ?>">
+                        <p class="mt-3 text-2xl font-bold <?= $gain >= 0 ? 'text-accent-dark' : 'text-red-700' ?>">
                             <?= $gain >= 0 ? '+' : '-' ?><?= holdingMoney(abs($gain)) ?>
                         </p>
                         <p class="mt-2 text-xs text-gray-500"><?= $gain >= 0 ? '+' : '' ?><?= number_format($gainPercent, 2) ?>% sample change</p>
@@ -178,7 +177,7 @@ include __DIR__ . '/../components/shared/head.php';
                                 <h2 class="text-base font-semibold text-gray-900">Holding overview</h2>
                                 <p class="mt-1 text-sm text-gray-500">Key information about this sample position</p>
                             </div>
-                            <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700">
+                            <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent-light text-accent-dark">
                                 <i class="fa-solid fa-chart-line"></i>
                             </span>
                         </div>
@@ -228,7 +227,7 @@ include __DIR__ . '/../components/shared/head.php';
                             </div>
 
                             <div class="flex items-center gap-3">
-                                <span class="flex h-9 w-9 items-center justify-center rounded-full bg-emerald-50 text-emerald-700">
+                                <span class="flex h-9 w-9 items-center justify-center rounded-full bg-accent-light text-accent-dark">
                                     <i class="fa-solid fa-arrow-trend-up text-xs"></i>
                                 </span>
                                 <div class="min-w-0 flex-1">

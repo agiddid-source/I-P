@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../config/app.php';
 
@@ -30,7 +29,7 @@ $holdings = [
         'value' => 8120,
         'units' => '70.00 units',
         'status' => 'Active',
-        'color' => '#2E90FA',
+        'color' => '#064B3E',
     ],
     [
         'id' => 'HLD-003',
@@ -43,7 +42,7 @@ $holdings = [
         'value' => 5880,
         'units' => '50.00 units',
         'status' => 'Active',
-        'color' => '#F79009',
+        'color' => '#DDA235',
     ],
 ];
 
@@ -99,7 +98,7 @@ include __DIR__ . '/../components/shared/head.php';
                 <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
                     <div class="flex items-center justify-between">
                         <p class="text-sm font-medium text-gray-500">Portfolio value</p>
-                        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700">
+                        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-accent-light text-accent-dark">
                             <i class="fa-solid fa-chart-pie"></i>
                         </span>
                     </div>
@@ -110,7 +109,7 @@ include __DIR__ . '/../components/shared/head.php';
                 <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
                     <div class="flex items-center justify-between">
                         <p class="text-sm font-medium text-gray-500">Invested capital</p>
-                        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-blue-50 text-blue-700">
+                        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-gold-light text-gold-dark">
                             <i class="fa-solid fa-wallet"></i>
                         </span>
                     </div>
@@ -121,11 +120,11 @@ include __DIR__ . '/../components/shared/head.php';
                 <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
                     <div class="flex items-center justify-between">
                         <p class="text-sm font-medium text-gray-500">Illustrative return</p>
-                        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700">
+                        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-accent-light text-accent-dark">
                             <i class="fa-solid fa-arrow-trend-up"></i>
                         </span>
                     </div>
-                    <p class="mt-4 text-2xl font-bold tracking-tight text-emerald-700">
+                    <p class="mt-4 text-2xl font-bold tracking-tight text-accent-dark">
                         +<?= portfolioMoney($totalReturn) ?>
                     </p>
                     <p class="mt-2 text-xs text-gray-500">
@@ -136,7 +135,7 @@ include __DIR__ . '/../components/shared/head.php';
                 <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
                     <div class="flex items-center justify-between">
                         <p class="text-sm font-medium text-gray-500">Number of holdings</p>
-                        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-violet-50 text-violet-700">
+                        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-brand/10 text-brand">
                             <i class="fa-solid fa-layer-group"></i>
                         </span>
                     </div>
@@ -152,7 +151,7 @@ include __DIR__ . '/../components/shared/head.php';
                             <h2 class="text-base font-semibold text-gray-900">Portfolio performance</h2>
                             <p class="mt-1 text-sm text-gray-500">Illustrative portfolio value over time</p>
                         </div>
-                        <select id="performanceRange" class="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-700 focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-100">
+                        <select id="performanceRange" class="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-700 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/10">
                             <option value="1M">1 month</option>
                             <option value="3M" selected>3 months</option>
                             <option value="6M">6 months</option>
@@ -200,7 +199,7 @@ include __DIR__ . '/../components/shared/head.php';
                     <p class="mt-1 text-sm text-gray-500">Share of sample portfolio value</p>
 
                     <div class="mx-auto mt-6 flex h-44 w-44 items-center justify-center rounded-full"
-                         style="background: conic-gradient(#0F9D78 0% 43.6%, #2E90FA 43.6% 76.2%, #F79009 76.2% 100%);">
+                         style="background: conic-gradient(#0F9D78 0% 43.6%, #064B3E 43.6% 76.2%, #DDA235 76.2% 100%);">
                         <div class="flex h-28 w-28 flex-col items-center justify-center rounded-full bg-white">
                             <span class="text-xs text-gray-500">Total value</span>
                             <span class="mt-1 text-lg font-bold text-gray-900">$24.85k</span>
@@ -210,19 +209,19 @@ include __DIR__ . '/../components/shared/head.php';
                     <div class="mt-6 space-y-3">
                         <div class="flex items-center justify-between text-sm">
                             <span class="flex items-center gap-2 text-gray-600">
-                                <span class="h-2.5 w-2.5 rounded-sm bg-emerald-600"></span> Fixed Income
+                                <span class="h-2.5 w-2.5 rounded-sm bg-accent"></span> Fixed Income
                             </span>
                             <span class="font-medium text-gray-900">43.6%</span>
                         </div>
                         <div class="flex items-center justify-between text-sm">
                             <span class="flex items-center gap-2 text-gray-600">
-                                <span class="h-2.5 w-2.5 rounded-sm bg-blue-500"></span> Equities
+                                <span class="h-2.5 w-2.5 rounded-sm bg-brand"></span> Equities
                             </span>
                             <span class="font-medium text-gray-900">32.7%</span>
                         </div>
                         <div class="flex items-center justify-between text-sm">
                             <span class="flex items-center gap-2 text-gray-600">
-                                <span class="h-2.5 w-2.5 rounded-sm bg-amber-500"></span> Real Assets
+                                <span class="h-2.5 w-2.5 rounded-sm bg-gold"></span> Real Assets
                             </span>
                             <span class="font-medium text-gray-900">23.7%</span>
                         </div>
@@ -240,9 +239,9 @@ include __DIR__ . '/../components/shared/head.php';
                         <div class="relative">
                             <i class="fa-solid fa-search pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-sm text-gray-400"></i>
                             <input id="holdingSearch" type="search" placeholder="Search holdings"
-                                   class="w-full rounded-lg border border-gray-300 py-2 pl-9 pr-3 text-sm focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-100 sm:w-56">
+                                   class="w-full rounded-lg border border-gray-300 py-2 pl-9 pr-3 text-sm focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/10 sm:w-56">
                         </div>
-                        <select id="holdingType" class="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-700 focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-100">
+                        <select id="holdingType" class="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-700 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/10">
                             <option value="all">All asset types</option>
                             <option value="Fixed Income">Fixed Income</option>
                             <option value="Equities">Equities</option>
@@ -273,12 +272,12 @@ include __DIR__ . '/../components/shared/head.php';
                                     data-type="<?= htmlspecialchars($holding['type']) ?>">
                                     <td class="whitespace-nowrap px-5 py-4">
                                         <div class="flex items-center gap-3">
-                                            <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700">
+                                            <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent-light text-accent-dark">
                                                 <i class="fa-solid fa-chart-line"></i>
                                             </span>
                                             <div>
                                                 <a href="<?= BASE_URL ?>/investor/holding-details.php?id=<?= urlencode($holding['id']) ?>"
-                                                   class="text-sm font-semibold text-gray-900 hover:text-emerald-700">
+                                                   class="text-sm font-semibold text-gray-900 hover:text-accent-dark">
                                                     <?= htmlspecialchars($holding['name']) ?>
                                                 </a>
                                                 <p class="mt-1 text-xs text-gray-500"><?= htmlspecialchars($holding['type']) ?> · <?= htmlspecialchars($holding['id']) ?></p>
@@ -288,7 +287,7 @@ include __DIR__ . '/../components/shared/head.php';
                                     <td class="whitespace-nowrap px-5 py-4 text-sm text-gray-700"><?= portfolioMoney($holding['invested']) ?></td>
                                     <td class="whitespace-nowrap px-5 py-4 text-sm font-semibold text-gray-900"><?= portfolioMoney($holding['value']) ?></td>
                                     <td class="whitespace-nowrap px-5 py-4">
-                                        <p class="text-sm font-semibold <?= $gain >= 0 ? 'text-emerald-700' : 'text-red-700' ?>">
+                                        <p class="text-sm font-semibold <?= $gain >= 0 ? 'text-accent-dark' : 'text-red-700' ?>">
                                             <?= $gain >= 0 ? '+' : '-' ?><?= portfolioMoney(abs($gain)) ?>
                                         </p>
                                         <p class="mt-1 text-xs text-gray-500"><?= $gain >= 0 ? '+' : '' ?><?= number_format($gainPercent, 2) ?>%</p>
@@ -300,7 +299,7 @@ include __DIR__ . '/../components/shared/head.php';
                                     </td>
                                     <td class="whitespace-nowrap px-5 py-4 text-right">
                                         <a href="<?= BASE_URL ?>/investor/holding-details.php?id=<?= urlencode($holding['id']) ?>"
-                                           class="text-sm font-semibold text-emerald-700 hover:text-emerald-800">Details <i class="fa-solid fa-arrow-right ml-1 text-xs"></i></a>
+                                           class="text-sm font-semibold text-accent-dark hover:text-accent-dark">Details <i class="fa-solid fa-arrow-right ml-1 text-xs"></i></a>
                                     </td>
                                 </tr>
                             <?php endforeach; ?>
@@ -364,4 +363,4 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 </script>
 
-<?php include __DIR__ . '/../components/shared/footer.php'; ?>
+<?php include __DIR__ . '/../components/shared/footer.php'; ?>s

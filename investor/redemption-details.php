@@ -37,7 +37,7 @@ $redemptions = [
         'requested' => 'Nov 12, 2026',
         'expected' => 'Nov 20, 2026',
         'status' => 'Settled',
-        'status_class' => 'bg-emerald-50 text-emerald-700 ring-emerald-200',
+        'status_class' => 'bg-accent-light text-accent-dark ring-accent/30',
         'settlement_account' => 'USD Cash Account',
         'note' => 'This illustrative redemption has settled to the cash account. A separate withdrawal would be required to move cash to a bank account.',
         'timeline' => [
@@ -58,7 +58,7 @@ $redemptions = [
         'requested' => 'Nov 08, 2026',
         'expected' => 'Nov 25, 2026',
         'status' => 'Processing',
-        'status_class' => 'bg-blue-50 text-blue-700 ring-blue-200',
+        'status_class' => 'bg-gold-light text-gold-dark ring-gold/40',
         'settlement_account' => 'EUR Cash Account',
         'note' => 'This sample request is in processing. Settlement timing is illustrative and depends on the product terms.',
         'timeline' => [
@@ -124,7 +124,7 @@ include ROOT_PATH . '/components/investor/topbar.php';
                     This sample redemption reference does not match a record in this prototype.
                 </p>
                 <a href="<?= BASE_URL ?>/investor/redemptions.php"
-                   class="mt-6 inline-flex items-center justify-center rounded-lg bg-[#0B1F33] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#163A59]">
+                   class="mt-6 inline-flex items-center justify-center rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-light">
                     View redemptions
                 </a>
             </section>
@@ -202,7 +202,7 @@ include ROOT_PATH . '/components/investor/topbar.php';
                                     <?php endif; ?>
 
                                     <span class="relative z-10 flex h-6 w-6 shrink-0 items-center justify-center rounded-full
-                                        <?= $step['state'] === 'complete' ? 'bg-emerald-100 text-emerald-700' : ($step['state'] === 'current' ? 'bg-blue-100 text-blue-700' : 'bg-gray-100 text-gray-400') ?>">
+                                        <?= $step['state'] === 'complete' ? 'bg-accent-light text-accent-dark' : ($step['state'] === 'current' ? 'bg-gold-light text-gold-dark' : 'bg-gray-100 text-gray-400') ?>">
                                         <?php if ($step['state'] === 'complete'): ?>
                                             <i class="fa-solid fa-check text-xs"></i>
                                         <?php elseif ($step['state'] === 'current'): ?>
@@ -217,7 +217,7 @@ include ROOT_PATH . '/components/investor/topbar.php';
                                         <p class="mt-1 text-sm text-gray-500"><?= htmlspecialchars($step['date']) ?></p>
                                     </div>
                                     <?php if ($step['state'] === 'current'): ?>
-                                        <span class="hidden rounded-full bg-blue-50 px-2.5 py-1 text-xs font-medium text-blue-700 sm:inline-flex">Current</span>
+                                        <span class="hidden rounded-full bg-gold-light px-2.5 py-1 text-xs font-medium text-gold-dark sm:inline-flex">Current</span>
                                     <?php endif; ?>
                                 </li>
                             <?php endforeach; ?>
@@ -231,9 +231,9 @@ include ROOT_PATH . '/components/investor/topbar.php';
                         <p class="mt-3 text-sm leading-6 text-gray-600">
                             <?= htmlspecialchars($redemption['note']) ?>
                         </p>
-                        <div class="mt-4 rounded-xl bg-emerald-50 p-4">
-                            <p class="text-sm font-semibold text-emerald-900">Redemption is not a withdrawal</p>
-                            <p class="mt-1 text-sm leading-5 text-emerald-800">
+                        <div class="mt-4 rounded-xl bg-accent-light p-4">
+                            <p class="text-sm font-semibold text-brand">Redemption is not a withdrawal</p>
+                            <p class="mt-1 text-sm leading-5 text-accent-dark">
                                 Once settled, proceeds are credited to your cash account. A separate withdrawal request is needed to transfer cash to a bank account.
                             </p>
                         </div>

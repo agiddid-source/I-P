@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../config/app.php';
 
@@ -74,9 +73,9 @@ include __DIR__ . '/../components/shared/head.php';
     <main class="p-4 sm:p-6 lg:p-8 max-w-6xl mx-auto">
 
         <div class="flex items-center gap-2 text-sm text-gray-500 mb-6">
-            <a href="cash.php" class="hover:text-emerald-700">Cash Account</a>
+            <a href="cash.php" class="hover:text-accent-dark">Cash Account</a>
             <i class="fa-solid fa-chevron-right text-xs"></i>
-            <a href="transactions.php" class="hover:text-emerald-700">Transactions</a>
+            <a href="transactions.php" class="hover:text-accent-dark">Transactions</a>
             <i class="fa-solid fa-chevron-right text-xs"></i>
             <span class="text-gray-900 font-medium">Funding Details</span>
         </div>
@@ -99,7 +98,7 @@ include __DIR__ . '/../components/shared/head.php';
             <?php
                 $statusStyles = [
                     'Completed' => 'bg-green-50 text-green-700',
-                    'Processing' => 'bg-blue-50 text-blue-700',
+                    'Processing' => 'bg-gold-light text-gold-dark',
                     'Pending' => 'bg-amber-50 text-amber-700',
                     'Failed' => 'bg-red-50 text-red-700'
                 ];
@@ -112,7 +111,7 @@ include __DIR__ . '/../components/shared/head.php';
 
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-7">
                 <div>
-                    <a href="cash.php" class="text-sm text-gray-500 hover:text-emerald-700 inline-flex items-center gap-2 mb-3">
+                    <a href="cash.php" class="text-sm text-gray-500 hover:text-accent-dark inline-flex items-center gap-2 mb-3">
                         <i class="fa-solid fa-arrow-left"></i> Back to Cash Account
                     </a>
                     <h1 class="text-2xl font-bold text-gray-900">Funding Details</h1>
@@ -204,8 +203,8 @@ include __DIR__ . '/../components/shared/head.php';
                         </div>
 
                         <?php if (!$isCompleted): ?>
-                            <div class="mt-6 bg-blue-50 border border-blue-100 rounded-lg p-4">
-                                <p class="text-sm text-blue-800">
+                            <div class="mt-6 bg-gold-light border border-gold/30 rounded-lg p-4">
+                                <p class="text-sm text-brand">
                                     <i class="fa-solid fa-circle-info mr-1"></i>
                                     This funding record has not yet been marked as completed. The displayed timeline is illustrative.
                                 </p>
@@ -241,7 +240,7 @@ include __DIR__ . '/../components/shared/head.php';
                 <div class="space-y-6">
 
                     <section class="bg-white border border-gray-200 rounded-xl p-6">
-                        <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center mb-4">
+                        <div class="w-11 h-11 rounded-xl bg-accent-light text-accent-dark flex items-center justify-center mb-4">
                             <i class="fa-solid fa-circle-check text-lg"></i>
                         </div>
                         <h3 class="font-bold text-gray-900">Funding Summary</h3>
@@ -265,7 +264,7 @@ include __DIR__ . '/../components/shared/head.php';
                         </div>
                     </section>
 
-                    <section class="bg-[#0B1F33] rounded-xl p-6 text-white">
+                    <section class="bg-brand rounded-xl p-6 text-white">
                         <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center mb-4">
                             <i class="fa-solid fa-shield-halved"></i>
                         </div>
@@ -273,7 +272,7 @@ include __DIR__ . '/../components/shared/head.php';
                         <p class="text-sm text-gray-300 mt-2 leading-relaxed">
                             If you have questions about this funding record, contact the platform support team.
                         </p>
-                        <a href="../public/resources.php" class="inline-flex items-center gap-2 mt-5 text-sm font-semibold text-emerald-300 hover:text-white">
+                        <a href="../public/resources.php" class="inline-flex items-center gap-2 mt-5 text-sm font-semibold text-gold hover:text-white">
                             Visit Help Centre <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
                     </section>

@@ -34,7 +34,7 @@ include ROOT_PATH . '/components/investor/topbar.php';
 
         <section class="overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
             <div class="border-b border-gray-100 px-5 py-8 text-center sm:px-8">
-                <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-emerald-50 text-emerald-600">
+                <div class="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-accent-light text-accent">
                     <i class="fa-solid fa-check text-2xl"></i>
                 </div>
                 <p class="mt-5 text-sm font-medium text-gray-500">Sample withdrawal confirmation</p>
@@ -93,9 +93,9 @@ include ROOT_PATH . '/components/investor/topbar.php';
                         </div>
                     </div>
 
-                    <div class="mt-5 rounded-xl bg-blue-50 p-4">
-                        <p class="text-sm font-semibold text-blue-900">What happens in a real process?</p>
-                        <p class="mt-2 text-sm leading-5 text-blue-800">
+                    <div class="mt-5 rounded-xl bg-gold-light p-4">
+                        <p class="text-sm font-semibold text-brand">What happens in a real process?</p>
+                        <p class="mt-2 text-sm leading-5 text-brand">
                             A withdrawal may be reviewed before payout. Once approved, the transfer can be processed and reconciled. Timing and fees depend on the applicable provider and account terms.
                         </p>
                     </div>
@@ -109,7 +109,7 @@ include ROOT_PATH . '/components/investor/topbar.php';
                         View cash account
                     </a>
                     <a href="<?= BASE_URL ?>/investor/withdrawals.php"
-                       class="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0B1F33] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#163A59]">
+                       class="inline-flex items-center justify-center gap-2 rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-light">
                         View withdrawals
                         <i class="fa-solid fa-arrow-right text-xs"></i>
                     </a>

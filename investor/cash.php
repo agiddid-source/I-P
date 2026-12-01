@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../config/app.php';
 
@@ -96,7 +95,7 @@ include __DIR__ . '/../components/shared/head.php';
                 <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
                     <div class="flex items-center justify-between">
                         <p class="text-sm font-medium text-gray-500">Total available cash</p>
-                        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700">
+                        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-accent-light text-accent-dark">
                             <i class="fa-solid fa-wallet"></i>
                         </span>
                     </div>
@@ -118,7 +117,7 @@ include __DIR__ . '/../components/shared/head.php';
                 <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm sm:col-span-2 xl:col-span-1">
                     <div class="flex items-center justify-between">
                         <p class="text-sm font-medium text-gray-500">Cash currencies</p>
-                        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-blue-50 text-blue-700">
+                        <span class="flex h-9 w-9 items-center justify-center rounded-lg bg-gold-light text-gold-dark">
                             <i class="fa-solid fa-coins"></i>
                         </span>
                     </div>
@@ -172,7 +171,7 @@ include __DIR__ . '/../components/shared/head.php';
 
                     <div class="mt-6 space-y-5">
                         <div class="flex gap-3">
-                            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-emerald-700">
+                            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-accent-light text-accent-dark">
                                 <i class="fa-solid fa-arrow-down"></i>
                             </span>
                             <div>
@@ -182,7 +181,7 @@ include __DIR__ . '/../components/shared/head.php';
                         </div>
 
                         <div class="flex gap-3">
-                            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-blue-50 text-blue-700">
+                            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-gold-light text-gold-dark">
                                 <i class="fa-solid fa-chart-line"></i>
                             </span>
                             <div>
@@ -202,7 +201,7 @@ include __DIR__ . '/../components/shared/head.php';
                         </div>
 
                         <div class="flex gap-3">
-                            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-violet-50 text-violet-700">
+                            <span class="flex h-9 w-9 shrink-0 items-center justify-center rounded-full bg-brand/10 text-brand">
                                 <i class="fa-solid fa-building-columns"></i>
                             </span>
                             <div>
@@ -221,7 +220,7 @@ include __DIR__ . '/../components/shared/head.php';
                         <p class="mt-1 text-sm text-gray-500">Illustrative account entries</p>
                     </div>
                     <a href="<?= BASE_URL ?>/investor/transactions.php"
-                       class="text-sm font-semibold text-emerald-700 hover:text-emerald-800">
+                       class="text-sm font-semibold text-accent-dark hover:text-accent-dark">
                         View all transactions <i class="fa-solid fa-arrow-right ml-1 text-xs"></i>
                     </a>
                 </div>
@@ -245,11 +244,11 @@ include __DIR__ . '/../components/shared/head.php';
                                         <p class="mt-1 text-xs text-gray-500"><?= htmlspecialchars($item['currency']) ?></p>
                                     </td>
                                     <td class="whitespace-nowrap px-5 py-4 text-sm text-gray-500"><?= htmlspecialchars($item['reference']) ?></td>
-                                    <td class="whitespace-nowrap px-5 py-4 text-sm font-semibold <?= $item['type'] === 'credit' ? 'text-emerald-700' : 'text-gray-900' ?>">
+                                    <td class="whitespace-nowrap px-5 py-4 text-sm font-semibold <?= $item['type'] === 'credit' ? 'text-accent-dark' : 'text-gray-900' ?>">
                                         <?= $item['type'] === 'credit' ? '+' : '−' ?><?= cashMoney($item['amount'], $item['currency']) ?>
                                     </td>
                                     <td class="whitespace-nowrap px-5 py-4">
-                                        <span class="inline-flex rounded-full px-2.5 py-1 text-xs font-medium <?= $item['status'] === 'Completed' ? 'bg-emerald-50 text-emerald-700' : 'bg-amber-50 text-amber-700' ?>">
+                                        <span class="inline-flex rounded-full px-2.5 py-1 text-xs font-medium <?= $item['status'] === 'Completed' ? 'bg-accent-light text-accent-dark' : 'bg-amber-50 text-amber-700' ?>">
                                             <?= htmlspecialchars($item['status']) ?>
                                         </span>
                                     </td>

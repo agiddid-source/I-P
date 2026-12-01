@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../config/app.php';
 
@@ -100,7 +99,7 @@ include ROOT_PATH . '/components/investor/sidebar.php';
                 </p>
 
                 <a href="<?= BASE_URL ?>/investor/transactions.php"
-                   class="inline-flex mt-6 bg-[#0B1F33] text-white px-5 py-3 rounded-lg text-sm font-semibold">
+                   class="inline-flex mt-6 bg-brand text-white px-5 py-3 rounded-lg text-sm font-semibold">
                     View Transactions
                 </a>
             </div>
@@ -110,7 +109,7 @@ include ROOT_PATH . '/components/investor/sidebar.php';
             <!-- BREADCRUMB -->
             <div class="flex items-center gap-2 text-sm text-gray-500 mb-6">
                 <a href="<?= BASE_URL ?>/investor/transactions.php"
-                   class="hover:text-emerald-700">
+                   class="hover:text-accent-dark">
                     Transactions
                 </a>
 
@@ -155,16 +154,16 @@ include ROOT_PATH . '/components/investor/sidebar.php';
             </section>
 
             <!-- PROTOTYPE NOTICE -->
-            <section class="bg-blue-50 border border-blue-100 rounded-xl p-4 mb-6">
+            <section class="bg-gold-light border border-gold/30 rounded-xl p-4 mb-6">
                 <div class="flex gap-3">
-                    <i class="fas fa-circle-info text-blue-700 mt-1"></i>
+                    <i class="fas fa-circle-info text-gold-dark mt-1"></i>
 
                     <div>
-                        <h2 class="text-sm font-semibold text-blue-900">
+                        <h2 class="text-sm font-semibold text-brand">
                             Illustrative order status
                         </h2>
 
-                        <p class="text-xs text-blue-800 mt-1 leading-relaxed">
+                        <p class="text-xs text-brand mt-1 leading-relaxed">
                             This order is sample data for the frontend prototype.
                             It was not submitted by the confirmation page, and no funds
                             have been moved or investment executed.
@@ -244,7 +243,7 @@ include ROOT_PATH . '/components/investor/sidebar.php';
 
                                         <div class="w-9 h-9 rounded-full flex items-center justify-center shrink-0
                                             <?= $step['complete']
-                                                ? 'bg-emerald-100 text-emerald-700'
+                                                ? 'bg-accent-light text-accent-dark'
                                                 : ($index === 1
                                                     ? 'bg-amber-100 text-amber-700'
                                                     : 'bg-gray-100 text-gray-400') ?>">
@@ -297,7 +296,7 @@ include ROOT_PATH . '/components/investor/sidebar.php';
                         <div class="space-y-4 mt-5">
 
                             <div class="flex gap-3">
-                                <div class="w-8 h-8 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center shrink-0">
+                                <div class="w-8 h-8 rounded-lg bg-gold-light text-gold-dark flex items-center justify-center shrink-0">
                                     <i class="fas fa-clipboard-check text-sm"></i>
                                 </div>
 
@@ -314,7 +313,7 @@ include ROOT_PATH . '/components/investor/sidebar.php';
                             </div>
 
                             <div class="flex gap-3">
-                                <div class="w-8 h-8 rounded-lg bg-purple-50 text-purple-700 flex items-center justify-center shrink-0">
+                                <div class="w-8 h-8 rounded-lg bg-brand/10 text-brand flex items-center justify-center shrink-0">
                                     <i class="fas fa-file-signature text-sm"></i>
                                 </div>
 
@@ -331,7 +330,7 @@ include ROOT_PATH . '/components/investor/sidebar.php';
                             </div>
 
                             <div class="flex gap-3">
-                                <div class="w-8 h-8 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+                                <div class="w-8 h-8 rounded-lg bg-accent-light text-accent-dark flex items-center justify-center shrink-0">
                                     <i class="fas fa-briefcase text-sm"></i>
                                 </div>
 
@@ -363,7 +362,7 @@ include ROOT_PATH . '/components/investor/sidebar.php';
                         </h2>
 
                         <div class="flex items-start gap-3 pb-5 border-b border-gray-100">
-                            <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+                            <div class="w-10 h-10 rounded-lg bg-accent-light text-accent-dark flex items-center justify-center shrink-0">
                                 <i class="fas fa-chart-line"></i>
                             </div>
 
@@ -442,7 +441,7 @@ include ROOT_PATH . '/components/investor/sidebar.php';
                                 </p>
 
                                 <a href="mailto:support@example.com"
-                                   class="inline-flex items-center gap-2 text-xs font-semibold text-emerald-700 hover:text-emerald-800 mt-3">
+                                   class="inline-flex items-center gap-2 text-xs font-semibold text-accent-dark hover:text-accent-dark mt-3">
                                     Contact Support
                                     <i class="fas fa-arrow-right"></i>
                                 </a>
@@ -452,7 +451,7 @@ include ROOT_PATH . '/components/investor/sidebar.php';
                     </section>
 
                     <a href="<?= BASE_URL ?>/investor/portfolio.php"
-                       class="w-full inline-flex items-center justify-center gap-2 bg-[#0B1F33] hover:bg-[#163A59] text-white text-sm font-semibold py-3 rounded-lg transition">
+                       class="w-full inline-flex items-center justify-center gap-2 bg-brand hover:bg-brand-light text-white text-sm font-semibold py-3 rounded-lg transition">
                         View Portfolio
                         <i class="fas fa-arrow-right text-xs"></i>
                     </a>

@@ -36,7 +36,7 @@ $documents = [
         'size' => '32 KB',
         'description' => 'Illustrative cash account entries for the sample period.',
         'icon' => 'fa-file-csv',
-        'icon_class' => 'bg-emerald-50 text-emerald-700',
+        'icon_class' => 'bg-accent-light text-accent-dark',
     ],
     [
         'id' => 'DOC-2026-0045',
@@ -146,12 +146,12 @@ include ROOT_PATH . '/components/investor/topbar.php';
             </div>
         </section>
 
-        <div class="mt-6 rounded-xl border border-blue-100 bg-blue-50 p-4">
+        <div class="mt-6 rounded-xl border border-gold/30 bg-gold-light p-4">
             <div class="flex gap-3">
-                <i class="fa-solid fa-circle-info mt-0.5 text-blue-600"></i>
+                <i class="fa-solid fa-circle-info mt-0.5 text-gold-dark"></i>
                 <div>
-                    <p class="text-sm font-semibold text-blue-900">Prototype notice</p>
-                    <p class="mt-1 text-sm leading-5 text-blue-800">
+                    <p class="text-sm font-semibold text-brand">Prototype notice</p>
+                    <p class="mt-1 text-sm leading-5 text-brand">
                         These are mock document listings. Preview opens a sample information panel only; no actual statement or downloadable file is stored here.
                     </p>
                 </div>
@@ -182,7 +182,7 @@ include ROOT_PATH . '/components/investor/topbar.php';
             </p>
         </div>
         <button type="button" id="closeDocumentModalFooter"
-                class="mt-5 w-full rounded-lg bg-[#0B1F33] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#163A59]">
+                class="mt-5 w-full rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-light">
             Close preview
         </button>
     </div>

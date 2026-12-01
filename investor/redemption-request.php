@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../config/app.php';
 
@@ -53,7 +52,7 @@ include __DIR__ . '/../components/shared/head.php';
     <main class="p-4 sm:p-6 lg:p-8 max-w-6xl mx-auto">
 
         <div class="mb-6">
-            <a href="redemptions.php" class="text-sm text-gray-500 hover:text-emerald-700 inline-flex items-center gap-2 mb-3">
+            <a href="redemptions.php" class="text-sm text-gray-500 hover:text-accent-dark inline-flex items-center gap-2 mb-3">
                 <i class="fa-solid fa-arrow-left"></i> Back to Redemptions
             </a>
             <h1 class="text-2xl font-bold text-gray-900">Request Redemption</h1>
@@ -85,7 +84,7 @@ include __DIR__ . '/../components/shared/head.php';
                     </div>
 
                     <label for="holdingSelect" class="block text-sm font-medium text-gray-700 mb-2">Investment holding</label>
-                    <select id="holdingSelect" name="holding" class="w-full px-4 py-3 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                    <select id="holdingSelect" name="holding" class="w-full px-4 py-3 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent">
                         <?php foreach ($holdings as $id => $holding): ?>
                             <option value="<?= htmlspecialchars($id) ?>" <?= $id === $selectedId ? 'selected' : '' ?>>
                                 <?= htmlspecialchars($holding['name']) ?> — <?= htmlspecialchars($id) ?>
@@ -100,9 +99,9 @@ include __DIR__ . '/../components/shared/head.php';
                                 <?= redemptionRequestMoney($selectedHolding['value'], $selectedHolding['symbol']) ?>
                             </p>
                         </div>
-                        <div class="rounded-lg bg-emerald-50 p-4">
-                            <p class="text-xs text-emerald-700">Illustrative Available to Redeem</p>
-                            <p id="availableValue" class="text-lg font-bold text-emerald-800 mt-2">
+                        <div class="rounded-lg bg-accent-light p-4">
+                            <p class="text-xs text-accent-dark">Illustrative Available to Redeem</p>
+                            <p id="availableValue" class="text-lg font-bold text-accent-dark mt-2">
                                 <?= redemptionRequestMoney($selectedHolding['available'], $selectedHolding['symbol']) ?>
                             </p>
                         </div>
@@ -136,7 +135,7 @@ include __DIR__ . '/../components/shared/head.php';
                             max="<?= htmlspecialchars((string) $selectedHolding['available']) ?>"
                             step="0.01"
                             placeholder="0.00"
-                            class="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                            class="w-full pl-10 pr-4 py-3 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent"
                             required
                         >
                     </div>
@@ -154,7 +153,7 @@ include __DIR__ . '/../components/shared/head.php';
 
                     <div class="mt-5 border-t border-gray-100 pt-5">
                         <label for="reasonSelect" class="block text-sm font-medium text-gray-700 mb-2">Reason for redemption <span class="text-gray-400 font-normal">(optional)</span></label>
-                        <select id="reasonSelect" name="reason" class="w-full px-4 py-3 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                        <select id="reasonSelect" name="reason" class="w-full px-4 py-3 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent">
                             <option value="">Select a reason</option>
                             <option>Personal financial needs</option>
                             <option>Portfolio rebalancing</option>
@@ -176,14 +175,14 @@ include __DIR__ . '/../components/shared/head.php';
 
                     <div class="space-y-4">
                         <label class="flex items-start gap-3 cursor-pointer">
-                            <input type="checkbox" id="termsAcknowledged" class="mt-1 rounded border-gray-300 text-emerald-600 focus:ring-emerald-500">
+                            <input type="checkbox" id="termsAcknowledged" class="mt-1 rounded border-gray-300 text-accent focus:ring-accent">
                             <span class="text-sm text-gray-600 leading-relaxed">
                                 I understand that this is a redemption request, not an immediate cash withdrawal, and that processing and settlement depend on the investment’s terms.
                             </span>
                         </label>
 
                         <label class="flex items-start gap-3 cursor-pointer">
-                            <input type="checkbox" id="riskAcknowledged" class="mt-1 rounded border-gray-300 text-emerald-600 focus:ring-emerald-500">
+                            <input type="checkbox" id="riskAcknowledged" class="mt-1 rounded border-gray-300 text-accent focus:ring-accent">
                             <span class="text-sm text-gray-600 leading-relaxed">
                                 I understand that the final amount may differ from this estimate due to applicable pricing, fees, or other product terms.
                             </span>
@@ -249,7 +248,7 @@ include __DIR__ . '/../components/shared/head.php';
 <!-- Demo confirmation modal -->
 <div id="redemptionModal" class="hidden fixed inset-0 z-[100] bg-gray-900/50 p-4 items-center justify-center">
     <div class="bg-white rounded-2xl w-full max-w-lg p-6 sm:p-8 shadow-xl">
-        <div class="w-14 h-14 rounded-full bg-emerald-50 text-emerald-700 flex items-center justify-center mx-auto mb-4">
+        <div class="w-14 h-14 rounded-full bg-accent-light text-accent-dark flex items-center justify-center mx-auto mb-4">
             <i class="fa-solid fa-clipboard-check text-2xl"></i>
         </div>
         <h2 class="text-xl font-bold text-gray-900 text-center">Demo request reviewed</h2>
@@ -268,7 +267,7 @@ include __DIR__ . '/../components/shared/head.php';
             </div>
         </div>
 
-        <button type="button" id="closeRedemptionModal" class="w-full mt-5 bg-[#0B1F33] text-white rounded-lg py-3 text-sm font-semibold hover:bg-[#071522]">
+        <button type="button" id="closeRedemptionModal" class="w-full mt-5 bg-brand text-white rounded-lg py-3 text-sm font-semibold hover:bg-brand-dark">
             Back to Redemptions
         </button>
     </div>

@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../config/app.php';
 
@@ -98,7 +97,7 @@ include __DIR__ . '/../components/shared/head.php';
 
                 <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
                     <p class="text-sm font-medium text-gray-500">Illustrative gain / loss</p>
-                    <p class="mt-3 text-2xl font-bold <?= $totalGain >= 0 ? 'text-emerald-700' : 'text-red-700' ?>">
+                    <p class="mt-3 text-2xl font-bold <?= $totalGain >= 0 ? 'text-accent-dark' : 'text-red-700' ?>">
                         <?= $totalGain >= 0 ? '+' : '-' ?><?= holdingsMoney(abs($totalGain)) ?>
                     </p>
                     <p class="mt-2 text-xs text-gray-500">Not a forecast or guaranteed return</p>
@@ -116,11 +115,11 @@ include __DIR__ . '/../components/shared/head.php';
                         <div class="relative">
                             <i class="fa-solid fa-search pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-sm text-gray-400"></i>
                             <input id="holdingsSearch" type="search" placeholder="Search holdings..."
-                                   class="w-full rounded-lg border border-gray-300 py-2 pl-9 pr-3 text-sm focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-100 sm:w-56">
+                                   class="w-full rounded-lg border border-gray-300 py-2 pl-9 pr-3 text-sm focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/10 sm:w-56">
                         </div>
 
                         <select id="holdingsFilter"
-                                class="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-700 focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-100">
+                                class="rounded-lg border border-gray-300 bg-white px-3 py-2 text-sm text-gray-700 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/10">
                             <option value="all">All asset types</option>
                             <option value="Fixed Income">Fixed Income</option>
                             <option value="Equities">Equities</option>
@@ -154,7 +153,7 @@ include __DIR__ . '/../components/shared/head.php';
 
                                     <td class="whitespace-nowrap px-5 py-4">
                                         <div class="flex items-center gap-3">
-                                            <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-50 text-emerald-700">
+                                            <span class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent-light text-accent-dark">
                                                 <i class="fa-solid fa-chart-line"></i>
                                             </span>
                                             <div>
@@ -173,7 +172,7 @@ include __DIR__ . '/../components/shared/head.php';
                                     </td>
 
                                     <td class="whitespace-nowrap px-5 py-4">
-                                        <p class="text-sm font-semibold <?= $gain >= 0 ? 'text-emerald-700' : 'text-red-700' ?>">
+                                        <p class="text-sm font-semibold <?= $gain >= 0 ? 'text-accent-dark' : 'text-red-700' ?>">
                                             <?= $gain >= 0 ? '+' : '-' ?><?= holdingsMoney(abs($gain)) ?>
                                         </p>
                                         <p class="mt-1 text-xs text-gray-500">
@@ -188,14 +187,14 @@ include __DIR__ . '/../components/shared/head.php';
                                     </td>
 
                                     <td class="whitespace-nowrap px-5 py-4">
-                                        <span class="rounded-full bg-emerald-50 px-2.5 py-1 text-xs font-medium text-emerald-700">
+                                        <span class="rounded-full bg-accent-light px-2.5 py-1 text-xs font-medium text-accent-dark">
                                             <?= htmlspecialchars($holding['status']) ?>
                                         </span>
                                     </td>
 
                                     <td class="whitespace-nowrap px-5 py-4 text-right">
                                         <a href="<?= BASE_URL ?>/investor/holding-details.php?id=<?= urlencode($holding['id']) ?>"
-                                           class="text-sm font-semibold text-emerald-700 hover:text-emerald-800">
+                                           class="text-sm font-semibold text-accent-dark hover:text-accent-dark">
                                             View <i class="fa-solid fa-arrow-right ml-1 text-xs"></i>
                                         </a>
                                     </td>

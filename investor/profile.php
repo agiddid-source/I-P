@@ -1,4 +1,3 @@
-
 <?php
 $pageTitle = 'My Profile';
 $bodyClass = 'bg-gray-50';
@@ -18,7 +17,7 @@ require_once __DIR__ . '/../components/shared/head.php';
             <!-- Page heading -->
             <div class="mb-8">
                 <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
-                    <a href="dashboard.php" class="hover:text-emerald-700">Dashboard</a>
+                    <a href="dashboard.php" class="hover:text-accent-dark">Dashboard</a>
                     <i class="fa-solid fa-chevron-right text-xs"></i>
                     <span class="text-gray-900">My Profile</span>
                 </div>
@@ -31,12 +30,12 @@ require_once __DIR__ . '/../components/shared/head.php';
 
             <!-- Profile overview -->
             <section class="bg-white border border-gray-200 rounded-xl overflow-hidden mb-6">
-                <div class="h-28 bg-gradient-to-r from-[#0B1F33] to-[#163A59]"></div>
+                <div class="h-28 bg-gradient-to-r from-brand to-brand-light"></div>
 
                 <div class="px-5 sm:px-7 pb-6">
                     <div class="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-4 -mt-10">
                         <div class="flex items-end gap-4">
-                            <div class="w-20 h-20 rounded-2xl bg-emerald-100 border-4 border-white flex items-center justify-center text-emerald-800 text-2xl font-bold shadow-sm">
+                            <div class="w-20 h-20 rounded-2xl bg-accent-light border-4 border-white flex items-center justify-center text-accent-dark text-2xl font-bold shadow-sm">
                                 JD
                             </div>
 
@@ -47,8 +46,8 @@ require_once __DIR__ . '/../components/shared/head.php';
                         </div>
 
                         <div class="flex items-center gap-2 pb-1">
-                            <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-50 text-emerald-700 text-xs font-semibold">
-                                <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+                            <span class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-accent-light text-accent-dark text-xs font-semibold">
+                                <span class="w-2 h-2 rounded-full bg-accent"></span>
                                 Verified account
                             </span>
                         </div>
@@ -65,7 +64,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                         </div>
                         <div>
                             <p class="text-xs text-gray-500">Account status</p>
-                            <p class="text-sm font-semibold text-emerald-700 mt-1">Active</p>
+                            <p class="text-sm font-semibold text-accent-dark mt-1">Active</p>
                         </div>
                     </div>
                 </div>
@@ -93,31 +92,31 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <div>
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="firstName">First name</label>
                                     <input type="text" id="firstName" value="John" required
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                 </div>
 
                                 <div>
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="lastName">Last name</label>
                                     <input type="text" id="lastName" value="Doe" required
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                 </div>
 
                                 <div>
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="middleName">Middle name</label>
                                     <input type="text" id="middleName" value="Michael"
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                 </div>
 
                                 <div>
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="dateOfBirth">Date of birth</label>
                                     <input type="date" id="dateOfBirth" value="1992-06-15"
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                 </div>
 
                                 <div>
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="nationality">Nationality</label>
                                     <select id="nationality"
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                         <option value="United States" selected>United States</option>
                                         <option value="United Kingdom">United Kingdom</option>
                                         <option value="Nigeria">Nigeria</option>
@@ -130,13 +129,13 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <div>
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="occupation">Occupation</label>
                                     <input type="text" id="occupation" value="Business Consultant"
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                 </div>
 
                             </div>
 
                             <div class="flex justify-end mt-6 pt-5 border-t border-gray-100">
-                                <button type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#0B1F33] hover:bg-[#163A59] text-white rounded-lg text-sm font-semibold transition">
+                                <button type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-brand hover:bg-brand-light text-white rounded-lg text-sm font-semibold transition">
                                     <i class="fa-regular fa-floppy-disk"></i>
                                     Save changes
                                 </button>
@@ -160,8 +159,8 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <div>
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="email">Email address</label>
                                     <input type="email" id="email" value="john.doe@example.com" required
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
-                                    <p class="text-xs text-emerald-700 mt-2">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
+                                    <p class="text-xs text-accent-dark mt-2">
                                         <i class="fa-solid fa-circle-check mr-1"></i> Verified email
                                     </p>
                                 </div>
@@ -169,8 +168,8 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <div>
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="phone">Phone number</label>
                                     <input type="tel" id="phone" value="+1 202 555 0148" required
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
-                                    <p class="text-xs text-emerald-700 mt-2">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
+                                    <p class="text-xs text-accent-dark mt-2">
                                         <i class="fa-solid fa-circle-check mr-1"></i> Verified phone
                                     </p>
                                 </div>
@@ -178,13 +177,13 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <div class="sm:col-span-2">
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="alternatePhone">Alternative phone number <span class="text-gray-400 font-normal">(Optional)</span></label>
                                     <input type="tel" id="alternatePhone" placeholder="Enter an alternative phone number"
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                 </div>
 
                             </div>
 
                             <div class="flex justify-end mt-6 pt-5 border-t border-gray-100">
-                                <button type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#0B1F33] hover:bg-[#163A59] text-white rounded-lg text-sm font-semibold transition">
+                                <button type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-brand hover:bg-brand-light text-white rounded-lg text-sm font-semibold transition">
                                     <i class="fa-regular fa-floppy-disk"></i>
                                     Save changes
                                 </button>
@@ -208,31 +207,31 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <div class="sm:col-span-2">
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="addressLine">Street address</label>
                                     <input type="text" id="addressLine" value="125 Market Street"
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                 </div>
 
                                 <div>
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="city">City</label>
                                     <input type="text" id="city" value="Washington"
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                 </div>
 
                                 <div>
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="state">State / Province</label>
                                     <input type="text" id="state" value="District of Columbia"
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                 </div>
 
                                 <div>
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="postalCode">Postal code</label>
                                     <input type="text" id="postalCode" value="20001"
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                 </div>
 
                                 <div>
                                     <label class="block text-sm font-medium text-gray-700 mb-2" for="country">Country</label>
                                     <select id="country"
-                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="w-full px-3.5 py-2.5 border border-gray-200 rounded-lg text-sm bg-white focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                         <option selected>United States</option>
                                         <option>United Kingdom</option>
                                         <option>Nigeria</option>
@@ -245,7 +244,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                             </div>
 
                             <div class="flex justify-end mt-6 pt-5 border-t border-gray-100">
-                                <button type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-[#0B1F33] hover:bg-[#163A59] text-white rounded-lg text-sm font-semibold transition">
+                                <button type="submit" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 bg-brand hover:bg-brand-light text-white rounded-lg text-sm font-semibold transition">
                                     <i class="fa-regular fa-floppy-disk"></i>
                                     Save changes
                                 </button>
@@ -268,7 +267,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <p class="text-xs text-gray-500">Investor ID</p>
                                 <div class="flex items-center justify-between gap-2 mt-1">
                                     <p class="text-sm font-semibold text-gray-900">INV-2026-00482</p>
-                                    <button type="button" id="copyInvestorId" class="text-gray-400 hover:text-emerald-700" title="Copy investor ID">
+                                    <button type="button" id="copyInvestorId" class="text-gray-400 hover:text-accent-dark" title="Copy investor ID">
                                         <i class="fa-regular fa-copy"></i>
                                     </button>
                                 </div>
@@ -299,46 +298,46 @@ require_once __DIR__ . '/../components/shared/head.php';
                         <div class="space-y-4 mt-5">
                             <div class="flex items-center justify-between gap-3">
                                 <div class="flex items-center gap-3">
-                                    <div class="w-9 h-9 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center">
+                                    <div class="w-9 h-9 rounded-lg bg-accent-light text-accent-dark flex items-center justify-center">
                                         <i class="fa-solid fa-id-card"></i>
                                     </div>
                                     <span class="text-sm text-gray-700">Identity verification</span>
                                 </div>
-                                <span class="text-xs font-semibold text-emerald-700">Verified</span>
+                                <span class="text-xs font-semibold text-accent-dark">Verified</span>
                             </div>
 
                             <div class="flex items-center justify-between gap-3">
                                 <div class="flex items-center gap-3">
-                                    <div class="w-9 h-9 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center">
+                                    <div class="w-9 h-9 rounded-lg bg-accent-light text-accent-dark flex items-center justify-center">
                                         <i class="fa-solid fa-house"></i>
                                     </div>
                                     <span class="text-sm text-gray-700">Address verification</span>
                                 </div>
-                                <span class="text-xs font-semibold text-emerald-700">Verified</span>
+                                <span class="text-xs font-semibold text-accent-dark">Verified</span>
                             </div>
 
                             <div class="flex items-center justify-between gap-3">
                                 <div class="flex items-center gap-3">
-                                    <div class="w-9 h-9 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center">
+                                    <div class="w-9 h-9 rounded-lg bg-accent-light text-accent-dark flex items-center justify-center">
                                         <i class="fa-solid fa-file-invoice"></i>
                                     </div>
                                     <span class="text-sm text-gray-700">Tax information</span>
                                 </div>
-                                <span class="text-xs font-semibold text-emerald-700">Submitted</span>
+                                <span class="text-xs font-semibold text-accent-dark">Submitted</span>
                             </div>
                         </div>
                     </section>
 
                     <!-- Security shortcut -->
-                    <section class="bg-[#0B1F33] rounded-xl p-5 text-white">
+                    <section class="bg-brand rounded-xl p-5 text-white">
                         <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center mb-4">
-                            <i class="fa-solid fa-shield-halved text-emerald-300"></i>
+                            <i class="fa-solid fa-shield-halved text-gold"></i>
                         </div>
                         <h3 class="font-semibold">Protect your account</h3>
                         <p class="text-sm text-gray-300 mt-2 leading-relaxed">
                             Review your password, two-factor authentication and active sessions.
                         </p>
-                        <a href="security.php" class="inline-flex items-center gap-2 mt-5 text-sm font-semibold text-emerald-300 hover:text-white">
+                        <a href="security.php" class="inline-flex items-center gap-2 mt-5 text-sm font-semibold text-gold hover:text-white">
                             Security settings <i class="fa-solid fa-arrow-right"></i>
                         </a>
                     </section>
@@ -354,7 +353,7 @@ require_once __DIR__ . '/../components/shared/head.php';
 
 <!-- Demo toast -->
 <div id="profileToast" class="fixed bottom-6 right-6 z-[100] hidden max-w-sm bg-gray-900 text-white px-4 py-3 rounded-lg shadow-xl flex items-center gap-3">
-    <i class="fa-solid fa-circle-check text-emerald-400"></i>
+    <i class="fa-solid fa-circle-check text-accent"></i>
     <span id="profileToastMessage" class="text-sm">Changes saved successfully.</span>
 </div>
 

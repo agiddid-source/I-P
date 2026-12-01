@@ -88,7 +88,7 @@ include ROOT_PATH . '/components/shared/head.php';
                     <div class="rounded-2xl border border-gray-200 bg-white p-5 shadow-sm">
                         <div class="flex items-center justify-between">
                             <span class="text-sm text-gray-500">Invested Capital</span>
-                            <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-purple-50 text-purple-600">
+                            <span class="flex h-10 w-10 items-center justify-center rounded-xl bg-brand/10 text-brand">
                                 <i class="fa-solid fa-briefcase"></i>
                             </span>
                         </div>
@@ -322,7 +322,7 @@ include ROOT_PATH . '/components/shared/head.php';
 
                     <a href="<?= BASE_URL ?>/investor/withdrawal-request.php"
                        class="flex items-center gap-3 rounded-xl border border-gray-200 bg-white p-4 transition hover:border-accent hover:shadow-sm">
-                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-purple-50 text-purple-600">
+                        <span class="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-brand/10 text-brand">
                             <i class="fa-solid fa-arrow-up-from-bracket"></i>
                         </span>
                         <span class="text-sm font-semibold text-gray-700">Withdraw</span>

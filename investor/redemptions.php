@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../config/app.php';
 
@@ -74,8 +73,8 @@ function redemptionMoney($amount, $symbol) {
 
 $statusStyles = [
     'Draft' => 'bg-gray-100 text-gray-700',
-    'Submitted' => 'bg-blue-50 text-blue-700',
-    'Under Review' => 'bg-purple-50 text-purple-700',
+    'Submitted' => 'bg-gold-light text-gold-dark',
+    'Under Review' => 'bg-brand/10 text-brand',
     'Processing' => 'bg-amber-50 text-amber-700',
     'Settled' => 'bg-green-50 text-green-700',
     'Rejected' => 'bg-red-50 text-red-700',
@@ -132,11 +131,11 @@ include __DIR__ . '/../components/shared/head.php';
         </div>
 
         <!-- Important flow -->
-        <div class="bg-blue-50 border border-blue-100 rounded-xl p-4 mb-6 flex gap-3">
-            <i class="fa-solid fa-circle-info text-blue-600 mt-0.5"></i>
+        <div class="bg-gold-light border border-gold/30 rounded-xl p-4 mb-6 flex gap-3">
+            <i class="fa-solid fa-circle-info text-gold-dark mt-0.5"></i>
             <div>
-                <p class="text-sm font-semibold text-blue-900">How redemptions work</p>
-                <p class="text-sm text-blue-800 mt-1 leading-relaxed">
+                <p class="text-sm font-semibold text-brand">How redemptions work</p>
+                <p class="text-sm text-brand mt-1 leading-relaxed">
                     A redemption request is reviewed and, when approved, processed according to the investment's terms.
                     Settled proceeds are credited to your cash account. A separate withdrawal is needed to transfer cash to a bank account.
                 </p>
@@ -159,11 +158,11 @@ include __DIR__ . '/../components/shared/head.php';
                                 id="redemptionSearch"
                                 type="text"
                                 placeholder="Search redemptions..."
-                                class="w-full sm:w-64 pl-9 pr-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                                class="w-full sm:w-64 pl-9 pr-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent"
                             >
                         </div>
 
-                        <select id="redemptionStatusFilter" class="px-3 py-2.5 border border-gray-200 rounded-lg text-sm text-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                        <select id="redemptionStatusFilter" class="px-3 py-2.5 border border-gray-200 rounded-lg text-sm text-gray-600 focus:outline-none focus:ring-2 focus:ring-accent">
                             <option value="all">All Statuses</option>
                             <option value="under review">Under Review</option>
                             <option value="processing">Processing</option>
@@ -198,7 +197,7 @@ include __DIR__ . '/../components/shared/head.php';
                             >
                                 <td class="px-5 py-4">
                                     <div class="flex items-center gap-3 min-w-56">
-                                        <div class="w-10 h-10 rounded-lg bg-teal-50 text-teal-700 flex items-center justify-center flex-shrink-0">
+                                        <div class="w-10 h-10 rounded-lg bg-brand/10 text-brand flex items-center justify-center flex-shrink-0">
                                             <i class="fa-solid fa-rotate-left"></i>
                                         </div>
                                         <div>
@@ -228,7 +227,7 @@ include __DIR__ . '/../components/shared/head.php';
                                 </td>
 
                                 <td class="px-5 py-4 text-right">
-                                    <a href="redemption-details.php?id=<?= urlencode($redemption['reference']) ?>" class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-700 hover:text-emerald-900">
+                                    <a href="redemption-details.php?id=<?= urlencode($redemption['reference']) ?>" class="inline-flex items-center gap-2 text-sm font-semibold text-accent-dark hover:text-accent-dark">
                                         View <i class="fa-solid fa-arrow-right text-xs"></i>
                                     </a>
                                 </td>
@@ -248,7 +247,7 @@ include __DIR__ . '/../components/shared/head.php';
 
             <div class="px-5 py-4 border-t border-gray-100 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
                 <p id="redemptionCount" class="text-xs text-gray-500">Showing <?= count($redemptions) ?> sample requests</p>
-                <button type="button" id="clearRedemptionFilters" class="text-sm font-semibold text-emerald-700 hover:text-emerald-900">
+                <button type="button" id="clearRedemptionFilters" class="text-sm font-semibold text-accent-dark hover:text-accent-dark">
                     Clear filters
                 </button>
             </div>

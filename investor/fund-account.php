@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../config/app.php';
 
@@ -52,7 +51,7 @@ include __DIR__ . '/../components/shared/head.php';
                         <div>
                             <label for="fundingCurrency" class="mb-2 block text-sm font-semibold text-gray-700">Currency</label>
                             <select id="fundingCurrency" name="currency" required
-                                    class="w-full rounded-lg border border-gray-300 bg-white px-3 py-3 text-sm text-gray-900 focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-100">
+                                    class="w-full rounded-lg border border-gray-300 bg-white px-3 py-3 text-sm text-gray-900 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/10">
                                 <?php foreach ($currencies as $code => $currency): ?>
                                     <option value="<?= htmlspecialchars($code) ?>">
                                         <?= htmlspecialchars($code . ' — ' . $currency['name']) ?>
@@ -67,7 +66,7 @@ include __DIR__ . '/../components/shared/head.php';
                                 <span id="currencySymbol" class="absolute left-3 top-1/2 -translate-y-1/2 text-sm font-medium text-gray-500">$</span>
                                 <input id="fundingAmount" name="amount" type="number" min="1" step="0.01" inputmode="decimal"
                                        placeholder="0.00" required
-                                       class="w-full rounded-lg border border-gray-300 py-3 pl-8 pr-3 text-lg font-semibold text-gray-900 focus:border-emerald-600 focus:outline-none focus:ring-2 focus:ring-emerald-100">
+                                       class="w-full rounded-lg border border-gray-300 py-3 pl-8 pr-3 text-lg font-semibold text-gray-900 focus:border-accent focus:outline-none focus:ring-2 focus:ring-accent/10">
                             </div>
                             <p class="mt-2 text-xs text-gray-500">Enter an amount of at least 1.00 in the selected currency.</p>
                         </div>
@@ -75,16 +74,16 @@ include __DIR__ . '/../components/shared/head.php';
                         <fieldset>
                             <legend class="mb-3 text-sm font-semibold text-gray-700">Choose a sample funding method</legend>
                             <div class="grid gap-3 sm:grid-cols-2">
-                                <label class="funding-method flex cursor-pointer items-start gap-3 rounded-lg border border-gray-200 p-4 transition hover:border-emerald-300">
-                                    <input type="radio" name="method" value="bank-transfer" checked class="mt-1 accent-emerald-600">
+                                <label class="funding-method flex cursor-pointer items-start gap-3 rounded-lg border border-gray-200 p-4 transition hover:border-accent/40">
+                                    <input type="radio" name="method" value="bank-transfer" checked class="mt-1 accent-accent">
                                     <span>
                                         <span class="block text-sm font-semibold text-gray-900">Bank transfer</span>
                                         <span class="mt-1 block text-xs leading-5 text-gray-500">Illustrative bank transfer option</span>
                                     </span>
                                 </label>
 
-                                <label class="funding-method flex cursor-pointer items-start gap-3 rounded-lg border border-gray-200 p-4 transition hover:border-emerald-300">
-                                    <input type="radio" name="method" value="card" class="mt-1 accent-emerald-600">
+                                <label class="funding-method flex cursor-pointer items-start gap-3 rounded-lg border border-gray-200 p-4 transition hover:border-accent/40">
+                                    <input type="radio" name="method" value="card" class="mt-1 accent-accent">
                                     <span>
                                         <span class="block text-sm font-semibold text-gray-900">Debit or credit card</span>
                                         <span class="mt-1 block text-xs leading-5 text-gray-500">Illustrative card payment option</span>
@@ -110,7 +109,7 @@ include __DIR__ . '/../components/shared/head.php';
                         </div>
 
                         <label class="flex items-start gap-3">
-                            <input id="fundingAcknowledgement" type="checkbox" required class="mt-1 rounded border-gray-300 accent-emerald-600">
+                            <input id="fundingAcknowledgement" type="checkbox" required class="mt-1 rounded border-gray-300 accent-accent">
                             <span class="text-sm leading-5 text-gray-600">
                                 I understand this is a demonstration form and no money will be transferred.
                             </span>
@@ -146,20 +145,20 @@ include __DIR__ . '/../components/shared/head.php';
                         </div>
 
                         <a href="<?= BASE_URL ?>/investor/cash.php"
-                           class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-emerald-700 hover:text-emerald-800">
+                           class="mt-5 inline-flex items-center gap-2 text-sm font-semibold text-accent-dark hover:text-accent-dark">
                             View cash account <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
                     </div>
 
                     <div class="rounded-xl border border-gray-200 bg-white p-5 shadow-sm">
                         <div class="flex items-center gap-2">
-                            <i class="fa-solid fa-shield-halved text-emerald-700"></i>
+                            <i class="fa-solid fa-shield-halved text-accent-dark"></i>
                             <h2 class="text-sm font-semibold text-gray-900">Before you fund</h2>
                         </div>
                         <ul class="mt-4 space-y-3 text-sm leading-5 text-gray-500">
-                            <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-xs text-emerald-600"></i><span>Use an account in your own name when supported.</span></li>
-                            <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-xs text-emerald-600"></i><span>Check supported currencies and funding limits.</span></li>
-                            <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-xs text-emerald-600"></i><span>Review any provider fees and processing times.</span></li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-xs text-accent"></i><span>Use an account in your own name when supported.</span></li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-xs text-accent"></i><span>Check supported currencies and funding limits.</span></li>
+                            <li class="flex gap-2"><i class="fa-solid fa-check mt-1 text-xs text-accent"></i><span>Review any provider fees and processing times.</span></li>
                         </ul>
                     </div>
                 </aside>
@@ -172,7 +171,7 @@ include __DIR__ . '/../components/shared/head.php';
 
 <div id="fundingDemoModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-gray-900/50 p-4" role="dialog" aria-modal="true" aria-labelledby="fundingDemoTitle">
     <div class="w-full max-w-md rounded-2xl bg-white p-6 shadow-xl">
-        <div class="flex h-12 w-12 items-center justify-center rounded-full bg-emerald-50 text-emerald-700">
+        <div class="flex h-12 w-12 items-center justify-center rounded-full bg-accent-light text-accent-dark">
             <i class="fa-solid fa-circle-check text-xl"></i>
         </div>
         <h2 id="fundingDemoTitle" class="mt-4 text-lg font-bold text-gray-900">Demo step complete</h2>

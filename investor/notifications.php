@@ -1,4 +1,3 @@
-
 <?php
 $pageTitle = 'Notifications';
 $bodyClass = 'bg-gray-50';
@@ -107,7 +106,7 @@ require_once __DIR__ . '/../components/shared/head.php';
             <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8">
                 <div>
                     <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
-                        <a href="dashboard.php" class="hover:text-emerald-700">Dashboard</a>
+                        <a href="dashboard.php" class="hover:text-accent-dark">Dashboard</a>
                         <i class="fa-solid fa-chevron-right text-xs"></i>
                         <span class="text-gray-900">Notifications</span>
                     </div>
@@ -152,7 +151,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                             <p class="text-sm text-gray-500">Unread</p>
                             <p id="unreadCount" class="text-2xl font-bold text-gray-900 mt-2">3</p>
                         </div>
-                        <div class="w-11 h-11 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center">
+                        <div class="w-11 h-11 rounded-xl bg-accent-light text-accent-dark flex items-center justify-center">
                             <i class="fa-solid fa-envelope text-lg"></i>
                         </div>
                     </div>
@@ -164,7 +163,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                             <p class="text-sm text-gray-500">Read</p>
                             <p id="readCount" class="text-2xl font-bold text-gray-900 mt-2">4</p>
                         </div>
-                        <div class="w-11 h-11 rounded-xl bg-blue-50 text-blue-700 flex items-center justify-center">
+                        <div class="w-11 h-11 rounded-xl bg-gold-light text-gold-dark flex items-center justify-center">
                             <i class="fa-solid fa-envelope-open text-lg"></i>
                         </div>
                     </div>
@@ -185,7 +184,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 type="search"
                                 id="notificationSearch"
                                 placeholder="Search notifications..."
-                                class="w-full pl-10 pr-4 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500"
+                                class="w-full pl-10 pr-4 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent"
                             >
                         </div>
 
@@ -230,9 +229,9 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <div class="w-11 h-11 shrink-0 rounded-xl flex items-center justify-center
                                     <?php
                                     echo match ($notification['color']) {
-                                        'emerald' => 'bg-emerald-50 text-emerald-700',
-                                        'blue' => 'bg-blue-50 text-blue-700',
-                                        'purple' => 'bg-purple-50 text-purple-700',
+                                        'emerald' => 'bg-accent-light text-accent-dark',
+                                        'blue' => 'bg-gold-light text-gold-dark',
+                                        'purple' => 'bg-brand/10 text-brand',
                                         'amber' => 'bg-amber-50 text-amber-700',
                                         default => 'bg-gray-100 text-gray-600'
                                     };
@@ -249,7 +248,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                                                     <?= htmlspecialchars($notification['title']) ?>
                                                 </h3>
 
-                                                <span class="unread-indicator <?= $notification['read'] ? 'hidden' : '' ?> w-2 h-2 rounded-full bg-emerald-500"></span>
+                                                <span class="unread-indicator <?= $notification['read'] ? 'hidden' : '' ?> w-2 h-2 rounded-full bg-accent"></span>
                                             </div>
 
                                             <p class="text-sm text-gray-500 leading-relaxed mt-1">
@@ -267,7 +266,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                                             <span class="text-xs font-medium text-gray-500 bg-gray-100 px-2.5 py-1 rounded-full">
                                                 <?= htmlspecialchars($notification['category']) ?>
                                             </span>
-                                            <span class="notification-status text-xs <?= $notification['read'] ? 'text-gray-400' : 'text-emerald-700 font-medium' ?>">
+                                            <span class="notification-status text-xs <?= $notification['read'] ? 'text-gray-400' : 'text-accent-dark font-medium' ?>">
                                                 <?= $notification['read'] ? 'Read' : 'Unread' ?>
                                             </span>
                                         </div>
@@ -275,14 +274,14 @@ require_once __DIR__ . '/../components/shared/head.php';
                                         <div class="flex items-center gap-4">
                                             <button
                                                 type="button"
-                                                class="mark-read text-xs font-semibold text-gray-500 hover:text-emerald-700 <?= $notification['read'] ? 'hidden' : '' ?>"
+                                                class="mark-read text-xs font-semibold text-gray-500 hover:text-accent-dark <?= $notification['read'] ? 'hidden' : '' ?>"
                                             >
                                                 Mark as read
                                             </button>
 
                                             <a
                                                 href="<?= htmlspecialchars($notification['link']) ?>"
-                                                class="text-xs font-semibold text-emerald-700 hover:text-emerald-800"
+                                                class="text-xs font-semibold text-accent-dark hover:text-accent-dark"
                                             >
                                                 View details <i class="fa-solid fa-arrow-right ml-1"></i>
                                             </a>
@@ -308,7 +307,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                     <button
                         type="button"
                         id="clearNotificationFilters"
-                        class="mt-4 text-sm font-semibold text-emerald-700 hover:text-emerald-800"
+                        class="mt-4 text-sm font-semibold text-accent-dark hover:text-accent-dark"
                     >
                         Clear filters
                     </button>
@@ -325,9 +324,9 @@ require_once __DIR__ . '/../components/shared/head.php';
             </section>
 
             <!-- Notification preferences shortcut -->
-            <div class="mt-6 bg-emerald-50 border border-emerald-100 rounded-xl p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+            <div class="mt-6 bg-accent-light border border-accent/20 rounded-xl p-5 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                 <div class="flex items-start gap-3">
-                    <div class="w-10 h-10 rounded-lg bg-white text-emerald-700 flex items-center justify-center shrink-0">
+                    <div class="w-10 h-10 rounded-lg bg-white text-accent-dark flex items-center justify-center shrink-0">
                         <i class="fa-solid fa-sliders"></i>
                     </div>
                     <div>
@@ -340,7 +339,7 @@ require_once __DIR__ . '/../components/shared/head.php';
 
                 <a
                     href="security.php"
-                    class="inline-flex items-center justify-center gap-2 text-sm font-semibold text-emerald-700 hover:text-emerald-800 whitespace-nowrap"
+                    class="inline-flex items-center justify-center gap-2 text-sm font-semibold text-accent-dark hover:text-accent-dark whitespace-nowrap"
                 >
                     View settings <i class="fa-solid fa-arrow-right"></i>
                 </a>

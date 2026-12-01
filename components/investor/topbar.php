@@ -1,5 +1,6 @@
-
 <?php
+include_once ROOT_PATH . '/components/investor/page-meta.php';
+
 $pageHeading = $pageHeading ?? 'Dashboard';
 $pageSubtitle = $pageSubtitle ?? 'Welcome back to your investment account.';
 ?>

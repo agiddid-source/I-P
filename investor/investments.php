@@ -221,7 +221,7 @@ include ROOT_PATH . '/components/investor/sidebar.php';
             <div class="bg-white border border-gray-200 rounded-xl p-5">
                 <div class="flex items-center justify-between">
                     <p class="text-sm text-gray-500">Starting investment</p>
-                    <span class="w-9 h-9 rounded-lg bg-purple-50 text-purple-600
+                    <span class="w-9 h-9 rounded-lg bg-brand/10 text-brand
                                  flex items-center justify-center">
                         <i class="fas fa-wallet"></i>
                     </span>
@@ -376,7 +376,7 @@ include ROOT_PATH . '/components/investor/sidebar.php';
                     $colorStyles = [
                         'blue' => 'bg-gold-light text-gold-dark',
                         'emerald' => 'bg-accent-light text-accent-dark',
-                        'purple' => 'bg-purple-50 text-purple-700',
+                        'purple' => 'bg-brand/10 text-brand',
                         'orange' => 'bg-orange-50 text-orange-700',
                         'cyan' => 'bg-gold-light text-gold-dark',
                         'rose' => 'bg-rose-50 text-rose-700'

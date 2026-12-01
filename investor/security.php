@@ -1,4 +1,3 @@
-
 <?php
 $pageTitle = 'Security Settings';
 $bodyClass = 'bg-gray-50';
@@ -18,9 +17,9 @@ require_once __DIR__ . '/../components/shared/head.php';
             <!-- Heading -->
             <div class="mb-8">
                 <div class="flex items-center gap-2 text-sm text-gray-500 mb-2">
-                    <a href="dashboard.php" class="hover:text-emerald-700">Dashboard</a>
+                    <a href="dashboard.php" class="hover:text-accent-dark">Dashboard</a>
                     <i class="fa-solid fa-chevron-right text-xs"></i>
-                    <a href="profile.php" class="hover:text-emerald-700">My Profile</a>
+                    <a href="profile.php" class="hover:text-accent-dark">My Profile</a>
                     <i class="fa-solid fa-chevron-right text-xs"></i>
                     <span class="text-gray-900">Security</span>
                 </div>
@@ -35,7 +34,7 @@ require_once __DIR__ . '/../components/shared/head.php';
             <section class="bg-white border border-gray-200 rounded-xl p-5 sm:p-6 mb-6">
                 <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
                     <div class="flex items-start gap-4">
-                        <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+                        <div class="w-12 h-12 rounded-xl bg-accent-light text-accent-dark flex items-center justify-center shrink-0">
                             <i class="fa-solid fa-shield-halved text-xl"></i>
                         </div>
 
@@ -47,7 +46,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                         </div>
                     </div>
 
-                    <span class="inline-flex items-center gap-2 px-3 py-1.5 bg-emerald-50 text-emerald-700 rounded-full text-xs font-semibold whitespace-nowrap">
+                    <span class="inline-flex items-center gap-2 px-3 py-1.5 bg-accent-light text-accent-dark rounded-full text-xs font-semibold whitespace-nowrap">
                         <i class="fa-solid fa-circle-check"></i>
                         Protection active
                     </span>
@@ -81,7 +80,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <h3 class="font-semibold text-gray-900">Password</h3>
                                 <p class="text-xs text-gray-500 mt-1">Update your account password.</p>
                             </div>
-                            <div class="w-10 h-10 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center">
+                            <div class="w-10 h-10 rounded-lg bg-gold-light text-gold-dark flex items-center justify-center">
                                 <i class="fa-solid fa-key"></i>
                             </div>
                         </div>
@@ -95,7 +94,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <div class="relative">
                                     <input type="password" id="currentPassword" required
                                         placeholder="Enter current password"
-                                        class="password-field w-full px-3.5 py-2.5 pr-11 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="password-field w-full px-3.5 py-2.5 pr-11 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                     <button type="button" class="toggle-password absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-700" data-target="currentPassword">
                                         <i class="fa-regular fa-eye"></i>
                                     </button>
@@ -109,7 +108,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <div class="relative">
                                     <input type="password" id="newPassword" required minlength="8"
                                         placeholder="Create a new password"
-                                        class="password-field w-full px-3.5 py-2.5 pr-11 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="password-field w-full px-3.5 py-2.5 pr-11 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                     <button type="button" class="toggle-password absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-700" data-target="newPassword">
                                         <i class="fa-regular fa-eye"></i>
                                     </button>
@@ -139,7 +138,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <div class="relative">
                                     <input type="password" id="confirmPassword" required
                                         placeholder="Confirm your new password"
-                                        class="password-field w-full px-3.5 py-2.5 pr-11 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500/20 focus:border-emerald-500">
+                                        class="password-field w-full px-3.5 py-2.5 pr-11 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent/20 focus:border-accent">
                                     <button type="button" class="toggle-password absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-700" data-target="confirmPassword">
                                         <i class="fa-regular fa-eye"></i>
                                     </button>
@@ -148,7 +147,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                             </div>
 
                             <div class="flex justify-end pt-4 border-t border-gray-100">
-                                <button type="submit" class="px-5 py-2.5 bg-[#0B1F33] hover:bg-[#163A59] text-white rounded-lg text-sm font-semibold transition">
+                                <button type="submit" class="px-5 py-2.5 bg-brand hover:bg-brand-light text-white rounded-lg text-sm font-semibold transition">
                                     Update password
                                 </button>
                             </div>
@@ -163,7 +162,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <h3 class="font-semibold text-gray-900">Two-factor authentication</h3>
                                 <p class="text-xs text-gray-500 mt-1">Add another layer of protection to your account.</p>
                             </div>
-                            <div class="w-10 h-10 rounded-lg bg-purple-50 text-purple-700 flex items-center justify-center">
+                            <div class="w-10 h-10 rounded-lg bg-brand/10 text-brand flex items-center justify-center">
                                 <i class="fa-solid fa-mobile-screen-button"></i>
                             </div>
                         </div>
@@ -180,7 +179,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                                 <label class="inline-flex items-center gap-3 cursor-pointer">
                                     <span id="twoFactorLabel" class="text-xs font-semibold text-gray-500">Disabled</span>
                                     <input type="checkbox" id="twoFactorToggle" class="sr-only peer">
-                                    <span class="relative w-11 h-6 bg-gray-200 rounded-full peer-checked:bg-emerald-600 transition after:content-[''] after:absolute after:w-5 after:h-5 after:top-0.5 after:left-0.5 after:bg-white after:rounded-full after:shadow after:transition-transform peer-checked:after:translate-x-5"></span>
+                                    <span class="relative w-11 h-6 bg-gray-200 rounded-full peer-checked:bg-accent transition after:content-[''] after:absolute after:w-5 after:h-5 after:top-0.5 after:left-0.5 after:bg-white after:rounded-full after:shadow after:transition-transform peer-checked:after:translate-x-5"></span>
                                 </label>
                             </div>
 
@@ -208,14 +207,14 @@ require_once __DIR__ . '/../components/shared/head.php';
                         <div class="divide-y divide-gray-100">
 
                             <div class="p-5 flex items-start gap-4">
-                                <div class="w-10 h-10 rounded-lg bg-emerald-50 text-emerald-700 flex items-center justify-center shrink-0">
+                                <div class="w-10 h-10 rounded-lg bg-accent-light text-accent-dark flex items-center justify-center shrink-0">
                                     <i class="fa-solid fa-laptop"></i>
                                 </div>
 
                                 <div class="flex-1 min-w-0">
                                     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-1">
                                         <p class="text-sm font-semibold text-gray-900">Windows · Chrome</p>
-                                        <span class="text-xs text-emerald-700 font-semibold">Current session</span>
+                                        <span class="text-xs text-accent-dark font-semibold">Current session</span>
                                     </div>
                                     <p class="text-xs text-gray-500 mt-1">Washington, United States · IP: 192.0.2.10</p>
                                     <p class="text-xs text-gray-400 mt-1">Today, 10:42 AM</p>
@@ -266,7 +265,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                                     </div>
                                 </div>
 
-                                <span class="text-xs font-semibold text-emerald-700">Current</span>
+                                <span class="text-xs font-semibold text-accent-dark">Current</span>
                             </div>
 
                             <div class="flex items-center justify-between gap-4 mt-5 pt-5 border-t border-gray-100">
@@ -299,7 +298,7 @@ require_once __DIR__ . '/../components/shared/head.php';
 
                         <div class="space-y-4 mt-5">
                             <div class="flex items-start gap-3">
-                                <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+                                <i class="fa-solid fa-circle-check text-accent mt-0.5"></i>
                                 <div>
                                     <p class="text-sm font-medium text-gray-800">Use a strong password</p>
                                     <p class="text-xs text-gray-500 mt-1">Avoid predictable words and reused passwords.</p>
@@ -315,7 +314,7 @@ require_once __DIR__ . '/../components/shared/head.php';
                             </div>
 
                             <div class="flex items-start gap-3">
-                                <i class="fa-solid fa-circle-check text-emerald-600 mt-0.5"></i>
+                                <i class="fa-solid fa-circle-check text-accent mt-0.5"></i>
                                 <div>
                                     <p class="text-sm font-medium text-gray-800">Review login activity</p>
                                     <p class="text-xs text-gray-500 mt-1">Check for devices you don't recognise.</p>
@@ -326,28 +325,28 @@ require_once __DIR__ . '/../components/shared/head.php';
 
                     <!-- Account recovery -->
                     <section class="bg-white border border-gray-200 rounded-xl p-5">
-                        <div class="w-10 h-10 rounded-lg bg-blue-50 text-blue-700 flex items-center justify-center mb-4">
+                        <div class="w-10 h-10 rounded-lg bg-gold-light text-gold-dark flex items-center justify-center mb-4">
                             <i class="fa-solid fa-life-ring"></i>
                         </div>
                         <h3 class="font-semibold text-gray-900">Account recovery</h3>
                         <p class="text-sm text-gray-500 mt-2 leading-relaxed">
                             Make sure your registered email and phone number are up to date so you can recover access if needed.
                         </p>
-                        <a href="profile.php" class="inline-flex items-center gap-2 mt-4 text-sm font-semibold text-emerald-700 hover:text-emerald-800">
+                        <a href="profile.php" class="inline-flex items-center gap-2 mt-4 text-sm font-semibold text-accent-dark hover:text-accent-dark">
                             Review profile <i class="fa-solid fa-arrow-right"></i>
                         </a>
                     </section>
 
                     <!-- Security support -->
-                    <section class="bg-[#0B1F33] rounded-xl p-5 text-white">
-                        <div class="w-10 h-10 rounded-lg bg-white/10 text-emerald-300 flex items-center justify-center mb-4">
+                    <section class="bg-brand rounded-xl p-5 text-white">
+                        <div class="w-10 h-10 rounded-lg bg-white/10 text-gold flex items-center justify-center mb-4">
                             <i class="fa-solid fa-headset"></i>
                         </div>
                         <h3 class="font-semibold">Need security assistance?</h3>
                         <p class="text-sm text-gray-300 mt-2 leading-relaxed">
                             If you suspect unauthorised access, contact the platform's support team immediately.
                         </p>
-                        <a href="../public/resources.php" class="inline-flex items-center gap-2 mt-5 text-sm font-semibold text-emerald-300 hover:text-white">
+                        <a href="../public/resources.php" class="inline-flex items-center gap-2 mt-5 text-sm font-semibold text-gold hover:text-white">
                             Visit support resources <i class="fa-solid fa-arrow-right"></i>
                         </a>
                     </section>
@@ -363,7 +362,7 @@ require_once __DIR__ . '/../components/shared/head.php';
 
 <!-- Demo toast -->
 <div id="securityToast" class="fixed bottom-6 right-6 z-[100] hidden max-w-sm bg-gray-900 text-white px-4 py-3 rounded-lg shadow-xl flex items-center gap-3">
-    <i class="fa-solid fa-circle-info text-emerald-400"></i>
+    <i class="fa-solid fa-circle-info text-accent"></i>
     <span id="securityToastMessage" class="text-sm">Demo action.</span>
 </div>
 
@@ -415,7 +414,7 @@ document.addEventListener('DOMContentLoaded', function () {
             const element = document.querySelector(`[data-rule="${rule}"]`);
             const icon = element.querySelector('i');
 
-            element.classList.toggle('text-emerald-700', passed);
+            element.classList.toggle('text-accent-dark', passed);
             element.classList.toggle('text-gray-400', !passed);
 
             icon.classList.toggle('fa-circle-check', passed);
@@ -438,7 +437,7 @@ document.addEventListener('DOMContentLoaded', function () {
             : 'Passwords do not match.';
 
         matchMessage.className = matches
-            ? 'text-xs mt-2 text-emerald-700'
+            ? 'text-xs mt-2 text-accent-dark'
             : 'text-xs mt-2 text-red-600';
 
         return matches;
@@ -490,16 +489,16 @@ document.addEventListener('DOMContentLoaded', function () {
 
         twoFactorLabel.textContent = enabled ? 'Enabled' : 'Disabled';
         twoFactorLabel.className = enabled
-            ? 'text-xs font-semibold text-emerald-700'
+            ? 'text-xs font-semibold text-accent-dark'
             : 'text-xs font-semibold text-gray-500';
 
         twoFactorSummary.textContent = enabled ? 'Enabled (demo)' : 'Not enabled';
         twoFactorSummary.className = enabled
-            ? 'text-sm font-semibold text-emerald-700 mt-1'
+            ? 'text-sm font-semibold text-accent-dark mt-1'
             : 'text-sm font-semibold text-amber-700 mt-1';
 
         twoFactorInfo.className = enabled
-            ? 'mt-5 p-4 bg-emerald-50 border border-emerald-100 rounded-lg'
+            ? 'mt-5 p-4 bg-accent-light border border-accent/20 rounded-lg'
             : 'mt-5 p-4 bg-amber-50 border border-amber-100 rounded-lg';
 
         twoFactorInfo.querySelector('p').textContent = enabled

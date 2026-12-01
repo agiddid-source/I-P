@@ -1,5 +1,5 @@
 <?php
-$currentPage = $currentPage ?? '';
+include_once ROOT_PATH . '/components/investor/page-meta.php';
 ?>
 
 <aside id="investorSidebar"
@@ -31,19 +31,19 @@ $currentPage = $currentPage ?? '';
         </p>
 
         <a href="<?= BASE_URL ?>/investor/dashboard.php"
-           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'dashboard' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>">
-            <i class="fa-solid fa-grid-2 w-5 text-center"></i>
+           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'dashboard' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>" <?= $currentPage === 'dashboard' ? 'aria-current="page"' : '' ?>>
+            <i class="fa-solid fa-table-cells-large w-5 text-center"></i>
             Dashboard
         </a>
 
         <a href="<?= BASE_URL ?>/investor/portfolio.php"
-           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'portfolio' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>">
+           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'portfolio' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>" <?= $currentPage === 'portfolio' ? 'aria-current="page"' : '' ?>>
             <i class="fa-solid fa-chart-pie w-5 text-center"></i>
             My Portfolio
         </a>
 
         <a href="<?= BASE_URL ?>/investor/holdings.php"
-           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'holdings' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>">
+           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'holdings' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>" <?= $currentPage === 'holdings' ? 'aria-current="page"' : '' ?>>
             <i class="fa-solid fa-wallet w-5 text-center"></i>
             My Holdings
         </a>
@@ -53,19 +53,19 @@ $currentPage = $currentPage ?? '';
         </p>
 
         <a href="<?= BASE_URL ?>/investor/investments.php"
-           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'investments' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>">
+           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'investments' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>" <?= $currentPage === 'investments' ? 'aria-current="page"' : '' ?>>
             <i class="fa-solid fa-magnifying-glass-chart w-5 text-center"></i>
             Explore Investments
         </a>
 
         <a href="<?= BASE_URL ?>/investor/transactions.php"
-           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'transactions' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>">
+           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'transactions' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>" <?= $currentPage === 'transactions' ? 'aria-current="page"' : '' ?>>
             <i class="fa-solid fa-arrow-right-arrow-left w-5 text-center"></i>
             Transactions
         </a>
 
         <a href="<?= BASE_URL ?>/investor/redemptions.php"
-           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'redemptions' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>">
+           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'redemptions' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>" <?= $currentPage === 'redemptions' ? 'aria-current="page"' : '' ?>>
             <i class="fa-solid fa-money-bill-transfer w-5 text-center"></i>
             Redemptions
         </a>
@@ -75,13 +75,13 @@ $currentPage = $currentPage ?? '';
         </p>
 
         <a href="<?= BASE_URL ?>/investor/cash.php"
-           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'cash' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>">
+           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'cash' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>" <?= $currentPage === 'cash' ? 'aria-current="page"' : '' ?>>
             <i class="fa-solid fa-building-columns w-5 text-center"></i>
             Cash Account
         </a>
 
         <a href="<?= BASE_URL ?>/investor/withdrawals.php"
-           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'withdrawals' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>">
+           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'withdrawals' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>" <?= $currentPage === 'withdrawals' ? 'aria-current="page"' : '' ?>>
             <i class="fa-solid fa-money-bill-wave w-5 text-center"></i>
             Withdrawals
         </a>
@@ -91,25 +91,25 @@ $currentPage = $currentPage ?? '';
         </p>
 
         <a href="<?= BASE_URL ?>/investor/documents.php"
-           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'documents' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>">
+           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'documents' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>" <?= $currentPage === 'documents' ? 'aria-current="page"' : '' ?>>
             <i class="fa-solid fa-folder-open w-5 text-center"></i>
             Documents
         </a>
 
         <a href="<?= BASE_URL ?>/investor/notifications.php"
-           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'notifications' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>">
+           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'notifications' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>" <?= $currentPage === 'notifications' ? 'aria-current="page"' : '' ?>>
             <i class="fa-solid fa-bell w-5 text-center"></i>
             Notifications
         </a>
 
         <a href="<?= BASE_URL ?>/investor/profile.php"
-           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'profile' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>">
+           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'profile' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>" <?= $currentPage === 'profile' ? 'aria-current="page"' : '' ?>>
             <i class="fa-solid fa-user-gear w-5 text-center"></i>
             My Profile
         </a>
 
         <a href="<?= BASE_URL ?>/investor/security.php"
-           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'security' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>">
+           class="flex items-center gap-3 rounded-xl px-3 py-3 text-sm font-medium <?= $currentPage === 'security' ? 'bg-accent-light text-accent-dark' : 'text-gray-600 hover:bg-gray-50' ?>" <?= $currentPage === 'security' ? 'aria-current="page"' : '' ?>>
             <i class="fa-solid fa-shield-halved w-5 text-center"></i>
             Security
         </a>

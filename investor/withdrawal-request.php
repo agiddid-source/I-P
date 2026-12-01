@@ -76,7 +76,7 @@ include ROOT_PATH . '/components/investor/topbar.php';
                         </div>
                         <div class="mt-2 flex flex-wrap items-center justify-between gap-2">
                             <p class="text-xs text-gray-500">Available: <span id="availableBalance" class="font-semibold text-gray-700">$2,850.00</span></p>
-                            <button type="button" id="useMaxAmount" class="text-xs font-semibold text-[#087A5D] hover:underline">Use maximum</button>
+                            <button type="button" id="useMaxAmount" class="text-xs font-semibold text-accent-dark hover:underline">Use maximum</button>
                         </div>
                         <p id="amountError" class="mt-2 hidden text-xs font-medium text-red-600"></p>
                     </div>
@@ -113,7 +113,7 @@ include ROOT_PATH . '/components/investor/topbar.php';
                             Cancel
                         </a>
                         <button type="submit"
-                                class="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0B1F33] px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-[#163A59]">
+                                class="inline-flex items-center justify-center gap-2 rounded-lg bg-brand px-5 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-light">
                             Review sample request
                             <i class="fa-solid fa-arrow-right text-xs"></i>
                         </button>
@@ -143,12 +143,12 @@ include ROOT_PATH . '/components/investor/topbar.php';
                     </div>
                 </section>
 
-                <section class="rounded-2xl border border-blue-100 bg-blue-50 p-5">
+                <section class="rounded-2xl border border-gold/30 bg-gold-light p-5">
                     <div class="flex gap-3">
-                        <i class="fa-solid fa-circle-info mt-0.5 text-blue-600"></i>
+                        <i class="fa-solid fa-circle-info mt-0.5 text-gold-dark"></i>
                         <div>
-                            <h2 class="text-sm font-semibold text-blue-900">Before you withdraw</h2>
-                            <p class="mt-2 text-sm leading-5 text-blue-800">
+                            <h2 class="text-sm font-semibold text-brand">Before you withdraw</h2>
+                            <p class="mt-2 text-sm leading-5 text-brand">
                                 Only settled cash can be withdrawn. Redemption proceeds must first settle into your cash account.
                             </p>
                         </div>
@@ -161,7 +161,7 @@ include ROOT_PATH . '/components/investor/topbar.php';
 
 <div id="withdrawalModal" class="fixed inset-0 z-[100] hidden items-center justify-center bg-gray-950/50 p-4" role="dialog" aria-modal="true" aria-labelledby="withdrawalModalTitle">
     <div class="w-full max-w-md rounded-2xl bg-white p-6 shadow-xl">
-        <div class="flex h-12 w-12 items-center justify-center rounded-full bg-emerald-50 text-emerald-600">
+        <div class="flex h-12 w-12 items-center justify-center rounded-full bg-accent-light text-accent">
             <i class="fa-solid fa-check text-xl"></i>
         </div>
         <h2 id="withdrawalModalTitle" class="mt-4 text-lg font-bold text-gray-900">Sample request reviewed</h2>
@@ -179,7 +179,7 @@ include ROOT_PATH . '/components/investor/topbar.php';
             </div>
         </div>
         <button type="button" id="closeWithdrawalModal"
-                class="mt-5 w-full rounded-lg bg-[#0B1F33] px-4 py-2.5 text-sm font-semibold text-white hover:bg-[#163A59]">
+                class="mt-5 w-full rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-white hover:bg-brand-light">
             Close
         </button>
     </div>

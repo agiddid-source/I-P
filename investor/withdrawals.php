@@ -23,7 +23,7 @@ $withdrawals = [
         'amount' => 300.00,
         'fee' => 2.50,
         'status' => 'Completed',
-        'status_class' => 'bg-emerald-50 text-emerald-700 ring-emerald-200',
+        'status_class' => 'bg-accent-light text-accent-dark ring-accent/30',
     ],
     [
         'id' => 'WDR-2026-0016',
@@ -33,7 +33,7 @@ $withdrawals = [
         'amount' => 500.00,
         'fee' => 0.00,
         'status' => 'Processing',
-        'status_class' => 'bg-blue-50 text-blue-700 ring-blue-200',
+        'status_class' => 'bg-gold-light text-gold-dark ring-gold/40',
     ],
     [
         'id' => 'WDR-2026-0015',
@@ -53,7 +53,7 @@ $withdrawals = [
         'amount' => 175.00,
         'fee' => 2.50,
         'status' => 'Completed',
-        'status_class' => 'bg-emerald-50 text-emerald-700 ring-emerald-200',
+        'status_class' => 'bg-accent-light text-accent-dark ring-accent/30',
     ],
 ];
 
@@ -82,7 +82,7 @@ include ROOT_PATH . '/components/investor/topbar.php';
                 </p>
             </div>
             <a href="<?= BASE_URL ?>/investor/withdrawal-request.php"
-               class="inline-flex items-center justify-center gap-2 rounded-lg bg-[#0B1F33] px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-[#163A59]">
+               class="inline-flex items-center justify-center gap-2 rounded-lg bg-brand px-4 py-2.5 text-sm font-semibold text-white transition hover:bg-brand-light">
                 <i class="fa-solid fa-arrow-up-right-from-square"></i>
                 Request withdrawal
             </a>
@@ -173,7 +173,7 @@ include ROOT_PATH . '/components/investor/topbar.php';
                                 </td>
                                 <td class="whitespace-nowrap px-5 py-4 text-right">
                                     <a href="<?= BASE_URL ?>/investor/withdrawal-details.php?id=<?= urlencode($withdrawal['id']) ?>"
-                                       class="inline-flex items-center gap-2 text-sm font-semibold text-[#0B1F33] hover:text-[#0F9D78]">
+                                       class="inline-flex items-center gap-2 text-sm font-semibold text-brand hover:text-[#0F9D78]">
                                         Details <i class="fa-solid fa-arrow-right text-xs"></i>
                                     </a>
                                 </td>
@@ -192,12 +192,12 @@ include ROOT_PATH . '/components/investor/topbar.php';
             </div>
         </section>
 
-        <div class="mt-6 rounded-xl border border-blue-100 bg-blue-50 p-4">
+        <div class="mt-6 rounded-xl border border-gold/30 bg-gold-light p-4">
             <div class="flex gap-3">
-                <i class="fa-solid fa-circle-info mt-0.5 text-blue-600"></i>
+                <i class="fa-solid fa-circle-info mt-0.5 text-gold-dark"></i>
                 <div>
-                    <p class="text-sm font-semibold text-blue-900">Prototype notice</p>
-                    <p class="mt-1 text-sm leading-5 text-blue-800">
+                    <p class="text-sm font-semibold text-brand">Prototype notice</p>
+                    <p class="mt-1 text-sm leading-5 text-brand">
                         All withdrawal records and figures are illustrative. This page does not send money, reserve funds, or update an account balance. A redemption must settle to your cash account before it can be withdrawn.
                     </p>
                 </div>

@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../config/app.php';
 
@@ -176,18 +175,18 @@ function transactionDetailMoney($amount, $symbol) {
 }
 
 $typeStyles = [
-    'Funding' => ['bg-blue-50 text-blue-700', 'fa-arrow-down-to-line'],
-    'Investment' => ['bg-purple-50 text-purple-700', 'fa-chart-line'],
-    'Withdrawal' => ['bg-orange-50 text-orange-700', 'fa-arrow-up-from-line'],
+    'Funding' => ['bg-gold-light text-gold-dark', 'fa-arrow-down'],
+    'Investment' => ['bg-brand/10 text-brand', 'fa-chart-line'],
+    'Withdrawal' => ['bg-orange-50 text-orange-700', 'fa-arrow-up'],
     'Return' => ['bg-green-50 text-green-700', 'fa-coins'],
-    'Redemption' => ['bg-teal-50 text-teal-700', 'fa-rotate-left']
+    'Redemption' => ['bg-brand/10 text-brand', 'fa-rotate-left']
 ];
 
 $statusStyles = [
     'Completed' => 'bg-green-50 text-green-700',
-    'Processing' => 'bg-blue-50 text-blue-700',
+    'Processing' => 'bg-gold-light text-gold-dark',
     'Pending' => 'bg-amber-50 text-amber-700',
-    'Under Review' => 'bg-purple-50 text-purple-700',
+    'Under Review' => 'bg-brand/10 text-brand',
     'Failed' => 'bg-red-50 text-red-700'
 ];
 
@@ -202,7 +201,7 @@ include __DIR__ . '/../components/shared/head.php';
     <main class="p-4 sm:p-6 lg:p-8 max-w-6xl mx-auto">
 
         <div class="flex items-center gap-2 text-sm text-gray-500 mb-6">
-            <a href="transactions.php" class="hover:text-emerald-700">Transactions</a>
+            <a href="transactions.php" class="hover:text-accent-dark">Transactions</a>
             <i class="fa-solid fa-chevron-right text-xs"></i>
             <span class="text-gray-900 font-medium">Transaction Details</span>
         </div>
@@ -234,7 +233,7 @@ include __DIR__ . '/../components/shared/head.php';
             <!-- Header -->
             <div class="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4 mb-7">
                 <div>
-                    <a href="transactions.php" class="text-sm text-gray-500 hover:text-emerald-700 inline-flex items-center gap-2 mb-3">
+                    <a href="transactions.php" class="text-sm text-gray-500 hover:text-accent-dark inline-flex items-center gap-2 mb-3">
                         <i class="fa-solid fa-arrow-left"></i> Back to Transactions
                     </a>
                     <h1 class="text-2xl font-bold text-gray-900">Transaction Details</h1>
@@ -336,8 +335,8 @@ include __DIR__ . '/../components/shared/head.php';
 
                         </div>
 
-                        <div class="mt-6 p-4 rounded-lg bg-blue-50 border border-blue-100">
-                            <p class="text-sm text-blue-900">
+                        <div class="mt-6 p-4 rounded-lg bg-gold-light border border-gold/30">
+                            <p class="text-sm text-brand">
                                 <i class="fa-solid fa-circle-info mr-1"></i>
                                 <?= htmlspecialchars($transaction['note']) ?>
                             </p>
@@ -406,7 +405,7 @@ include __DIR__ . '/../components/shared/head.php';
                         </p>
                     </section>
 
-                    <section class="bg-[#0B1F33] rounded-xl p-6 text-white">
+                    <section class="bg-brand rounded-xl p-6 text-white">
                         <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center mb-4">
                             <i class="fa-solid fa-headset"></i>
                         </div>
@@ -414,7 +413,7 @@ include __DIR__ . '/../components/shared/head.php';
                         <p class="text-sm text-gray-300 mt-2 leading-relaxed">
                             Contact support if you have questions about this transaction or its status.
                         </p>
-                        <a href="../public/resources.php" class="inline-flex items-center gap-2 mt-5 text-sm font-semibold text-emerald-300 hover:text-white">
+                        <a href="../public/resources.php" class="inline-flex items-center gap-2 mt-5 text-sm font-semibold text-gold hover:text-white">
                             Visit Help Centre <i class="fa-solid fa-arrow-right text-xs"></i>
                         </a>
                     </section>

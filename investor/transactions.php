@@ -1,4 +1,3 @@
-
 <?php
 require_once __DIR__ . '/../config/app.php';
 
@@ -117,18 +116,18 @@ function transactionMoney($amount, $symbol) {
 }
 
 $typeStyles = [
-    'Funding' => ['bg-blue-50 text-blue-700', 'fa-arrow-down-to-line'],
-    'Investment' => ['bg-purple-50 text-purple-700', 'fa-chart-line'],
-    'Withdrawal' => ['bg-orange-50 text-orange-700', 'fa-arrow-up-from-line'],
+    'Funding' => ['bg-gold-light text-gold-dark', 'fa-arrow-down'],
+    'Investment' => ['bg-brand/10 text-brand', 'fa-chart-line'],
+    'Withdrawal' => ['bg-orange-50 text-orange-700', 'fa-arrow-up'],
     'Return' => ['bg-green-50 text-green-700', 'fa-coins'],
-    'Redemption' => ['bg-teal-50 text-teal-700', 'fa-rotate-left']
+    'Redemption' => ['bg-brand/10 text-brand', 'fa-rotate-left']
 ];
 
 $statusStyles = [
     'Completed' => 'bg-green-50 text-green-700',
-    'Processing' => 'bg-blue-50 text-blue-700',
+    'Processing' => 'bg-gold-light text-gold-dark',
     'Pending' => 'bg-amber-50 text-amber-700',
-    'Under Review' => 'bg-purple-50 text-purple-700',
+    'Under Review' => 'bg-brand/10 text-brand',
     'Failed' => 'bg-red-50 text-red-700'
 ];
 
@@ -161,7 +160,7 @@ include __DIR__ . '/../components/shared/head.php';
             <div class="bg-white border border-gray-200 rounded-xl p-5">
                 <div class="flex items-center justify-between">
                     <p class="text-sm text-gray-500">Total Transactions</p>
-                    <div class="w-9 h-9 rounded-lg bg-blue-50 text-blue-600 flex items-center justify-center">
+                    <div class="w-9 h-9 rounded-lg bg-gold-light text-gold-dark flex items-center justify-center">
                         <i class="fa-solid fa-list"></i>
                     </div>
                 </div>
@@ -194,7 +193,7 @@ include __DIR__ . '/../components/shared/head.php';
             <div class="bg-white border border-gray-200 rounded-xl p-5">
                 <div class="flex items-center justify-between">
                     <p class="text-sm text-gray-500">Transaction Types</p>
-                    <div class="w-9 h-9 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center">
+                    <div class="w-9 h-9 rounded-lg bg-brand/10 text-brand flex items-center justify-center">
                         <i class="fa-solid fa-shapes"></i>
                     </div>
                 </div>
@@ -221,11 +220,11 @@ include __DIR__ . '/../components/shared/head.php';
                                 type="text"
                                 id="transactionSearch"
                                 placeholder="Search transactions..."
-                                class="w-full sm:w-64 pl-9 pr-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-emerald-500"
+                                class="w-full sm:w-64 pl-9 pr-3 py-2.5 border border-gray-200 rounded-lg text-sm focus:outline-none focus:ring-2 focus:ring-accent"
                             >
                         </div>
 
-                        <select id="typeFilter" class="px-3 py-2.5 border border-gray-200 rounded-lg text-sm text-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                        <select id="typeFilter" class="px-3 py-2.5 border border-gray-200 rounded-lg text-sm text-gray-600 focus:outline-none focus:ring-2 focus:ring-accent">
                             <option value="all">All Types</option>
                             <option value="funding">Funding</option>
                             <option value="investment">Investment</option>
@@ -234,7 +233,7 @@ include __DIR__ . '/../components/shared/head.php';
                             <option value="return">Return</option>
                         </select>
 
-                        <select id="statusFilter" class="px-3 py-2.5 border border-gray-200 rounded-lg text-sm text-gray-600 focus:outline-none focus:ring-2 focus:ring-emerald-500">
+                        <select id="statusFilter" class="px-3 py-2.5 border border-gray-200 rounded-lg text-sm text-gray-600 focus:outline-none focus:ring-2 focus:ring-accent">
                             <option value="all">All Statuses</option>
                             <option value="completed">Completed</option>
                             <option value="processing">Processing</option>
@@ -314,7 +313,7 @@ include __DIR__ . '/../components/shared/head.php';
                                 <td class="px-5 py-4 text-right">
                                     <a
                                         href="transaction-details.php?id=<?= urlencode($transaction['reference']) ?>"
-                                        class="inline-flex items-center gap-2 text-sm font-semibold text-emerald-700 hover:text-emerald-900"
+                                        class="inline-flex items-center gap-2 text-sm font-semibold text-accent-dark hover:text-accent-dark"
                                     >
                                         View <i class="fa-solid fa-arrow-right text-xs"></i>
                                     </a>
@@ -341,7 +340,7 @@ include __DIR__ . '/../components/shared/head.php';
                 <button
                     type="button"
                     id="clearFilters"
-                    class="text-sm font-semibold text-emerald-700 hover:text-emerald-900"
+                    class="text-sm font-semibold text-accent-dark hover:text-accent-dark"
                 >
                     Clear filters
                 </button>
@@ -350,11 +349,11 @@ include __DIR__ . '/../components/shared/head.php';
         </section>
 
         <!-- Important distinction -->
-        <div class="mt-6 bg-blue-50 border border-blue-100 rounded-xl p-4 flex gap-3">
-            <i class="fa-solid fa-circle-info text-blue-600 mt-0.5"></i>
+        <div class="mt-6 bg-gold-light border border-gold/30 rounded-xl p-4 flex gap-3">
+            <i class="fa-solid fa-circle-info text-gold-dark mt-0.5"></i>
             <div>
-                <p class="text-sm font-semibold text-blue-900">Understanding your transactions</p>
-                <p class="text-sm text-blue-800 mt-1 leading-relaxed">
+                <p class="text-sm font-semibold text-brand">Understanding your transactions</p>
+                <p class="text-sm text-brand mt-1 leading-relaxed">
                     Funding adds money to your cash account. Investments commit cash to an asset.
                     Redemptions return settled investment proceeds to cash, while withdrawals move
                     available cash out to a linked bank account.
