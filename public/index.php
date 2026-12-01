@@ -339,7 +339,7 @@ include ROOT_PATH . '/components/public/header.php';
             <!-- Managed Portfolios -->
             <div class="group border border-border rounded-xl p-7 hover:border-accent hover:shadow-card transition">
 
-                <div class="w-14 h-14 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center mb-6 group-hover:scale-105 transition">
+                <div class="w-14 h-14 bg-brand/10 text-brand rounded-xl flex items-center justify-center mb-6 group-hover:scale-105 transition">
                     <i class="fa-solid fa-layer-group text-2xl"></i>
                 </div>
 
@@ -473,7 +473,7 @@ include ROOT_PATH . '/components/public/header.php';
             <!-- Opportunity 2 -->
             <article class="bg-white border border-border rounded-2xl overflow-hidden hover:shadow-card transition">
 
-                <div class="h-44 bg-gradient-to-br from-emerald-700 to-teal-500 flex items-center justify-center relative">
+                <div class="h-44 bg-gradient-to-br from-brand to-accent flex items-center justify-center relative">
 
                     <i class="fa-solid fa-chart-line text-white/30 text-7xl"></i>
 
@@ -701,7 +701,7 @@ include ROOT_PATH . '/components/public/header.php';
 
                 <div class="bg-canvas rounded-2xl p-7">
 
-                    <div class="w-12 h-12 bg-purple-50 text-purple-600 rounded-xl flex items-center justify-center mb-5">
+                    <div class="w-12 h-12 bg-brand/10 text-brand rounded-xl flex items-center justify-center mb-5">
                         <i class="fa-solid fa-sliders text-xl"></i>
                     </div>
 

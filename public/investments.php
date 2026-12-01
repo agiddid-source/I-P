@@ -60,7 +60,7 @@ include ROOT_PATH . '/components/public/header.php';
             </div>
 
             <div class="bg-white border border-gray-200 rounded-xl p-5">
-                <div class="w-11 h-11 rounded-lg bg-emerald-50 text-accent flex items-center justify-center mb-4">
+                <div class="w-11 h-11 rounded-lg bg-accent-light text-accent flex items-center justify-center mb-4">
                     <i class="fa-solid fa-file-lines text-lg"></i>
                 </div>
                 <h3 class="font-semibold text-gray-900 mb-1">Clear product information</h3>
@@ -203,7 +203,7 @@ include ROOT_PATH . '/components/public/header.php';
                 data-category="equities"
                 data-search="global equity access stocks shares equities">
 
-                <div class="h-40 bg-gradient-to-br from-emerald-700 to-teal-900 p-6 flex flex-col justify-between">
+                <div class="h-40 bg-gradient-to-br from-brand to-brand-dark p-6 flex flex-col justify-between">
                     <div class="flex justify-between items-start">
                         <span class="bg-white/15 text-white text-xs px-3 py-1 rounded-full">
                             Equities
@@ -307,7 +307,7 @@ include ROOT_PATH . '/components/public/header.php';
                 data-category="managed"
                 data-search="balanced managed portfolio diversified investment">
 
-                <div class="h-40 bg-gradient-to-br from-purple-700 to-indigo-900 p-6 flex flex-col justify-between">
+                <div class="h-40 bg-gradient-to-br from-gold-dark to-brand-dark p-6 flex flex-col justify-between">
                     <div class="flex justify-between items-start">
                         <span class="bg-white/15 text-white text-xs px-3 py-1 rounded-full">
                             Managed Portfolio
@@ -390,7 +390,7 @@ include ROOT_PATH . '/components/public/header.php';
                         </div>
                         <div>
                             <p class="text-xs text-muted mb-1">Risk classification</p>
-                            <p class="font-semibold text-emerald-700">Lower</p>
+                            <p class="font-semibold text-accent-dark">Lower</p>
                         </div>
                         <div>
                             <p class="text-xs text-muted mb-1">Currency</p>
