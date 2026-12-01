@@ -73,7 +73,7 @@ include ROOT_PATH . '/components/public/header.php';
             <!-- STEP 2 -->
             <article class="bg-white border border-gray-200 rounded-xl p-6 md:p-8">
                 <div class="flex items-start gap-4">
-                    <div class="w-12 h-12 shrink-0 rounded-xl bg-emerald-50 text-accent flex items-center justify-center">
+                    <div class="w-12 h-12 shrink-0 rounded-xl bg-accent-light text-accent flex items-center justify-center">
                         <i class="fa-solid fa-shield-halved text-lg"></i>
                     </div>
                     <div>
@@ -90,7 +90,7 @@ include ROOT_PATH . '/components/public/header.php';
             <!-- STEP 3 -->
             <article class="bg-white border border-gray-200 rounded-xl p-6 md:p-8">
                 <div class="flex items-start gap-4">
-                    <div class="w-12 h-12 shrink-0 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center">
+                    <div class="w-12 h-12 shrink-0 rounded-xl bg-brand/10 text-brand flex items-center justify-center">
                         <i class="fa-solid fa-magnifying-glass-chart text-lg"></i>
                     </div>
                     <div>
@@ -188,7 +188,7 @@ include ROOT_PATH . '/components/public/header.php';
                 </div>
 
                 <div class="bg-canvas rounded-xl p-6 md:p-8">
-                    <div class="w-12 h-12 rounded-xl bg-emerald-50 text-accent flex items-center justify-center mb-5">
+                    <div class="w-12 h-12 rounded-xl bg-accent-light text-accent flex items-center justify-center mb-5">
                         <i class="fa-solid fa-building-columns text-lg"></i>
                     </div>
                     <h3 class="text-xl font-bold text-gray-900 mb-3">Withdrawal</h3>

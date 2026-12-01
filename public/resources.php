@@ -152,7 +152,7 @@ include ROOT_PATH . '/components/public/header.php';
             <article class="resource-card bg-white border border-gray-200 rounded-xl p-6 flex flex-col"
                 data-category="basics"
                 data-search="diversification portfolio allocation concentration">
-                <div class="w-11 h-11 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center mb-5">
+                <div class="w-11 h-11 rounded-lg bg-brand/10 text-brand flex items-center justify-center mb-5">
                     <i class="fa-solid fa-chart-pie text-lg"></i>
                 </div>
                 <span class="text-xs font-semibold text-accent">INVESTING BASICS</span>
@@ -203,7 +203,7 @@ include ROOT_PATH . '/components/public/header.php';
             <article class="resource-card bg-white border border-gray-200 rounded-xl p-6 flex flex-col"
                 data-category="process"
                 data-search="investment documents product terms fees eligibility">
-                <div class="w-11 h-11 rounded-lg bg-emerald-50 text-accent flex items-center justify-center mb-5">
+                <div class="w-11 h-11 rounded-lg bg-accent-light text-accent flex items-center justify-center mb-5">
                     <i class="fa-solid fa-file-lines text-lg"></i>
                 </div>
                 <span class="text-xs font-semibold text-accent">PLATFORM PROCESSES</span>

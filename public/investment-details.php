@@ -37,7 +37,7 @@ include ROOT_PATH . '/components/public/header.php';
                             <span class="bg-white/15 px-3 py-1.5 rounded-full text-xs font-medium">
                                 Fixed Income
                             </span>
-                            <span class="bg-emerald-400/20 text-emerald-200 px-3 py-1.5 rounded-full text-xs font-medium">
+                            <span class="bg-gold/20 text-gold-light px-3 py-1.5 rounded-full text-xs font-medium">
                                 Illustrative product
                             </span>
                         </div>
@@ -111,7 +111,7 @@ include ROOT_PATH . '/components/public/header.php';
                         </div>
 
                         <div class="flex gap-3">
-                            <div class="w-10 h-10 rounded-lg bg-emerald-50 text-accent flex items-center justify-center shrink-0">
+                            <div class="w-10 h-10 rounded-lg bg-accent-light text-accent flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-calendar-days"></i>
                             </div>
                             <div>
@@ -135,7 +135,7 @@ include ROOT_PATH . '/components/public/header.php';
                         </div>
 
                         <div class="flex gap-3">
-                            <div class="w-10 h-10 rounded-lg bg-purple-50 text-purple-600 flex items-center justify-center shrink-0">
+                            <div class="w-10 h-10 rounded-lg bg-brand/10 text-brand flex items-center justify-center shrink-0">
                                 <i class="fa-solid fa-file-shield"></i>
                             </div>
                             <div>

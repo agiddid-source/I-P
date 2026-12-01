@@ -30,7 +30,7 @@ $activePage = $activePage ?? '';
 
                 <a href="<?= BASE_URL ?>/public/investments.php"
                    class="<?= $activePage === 'investments' ? 'text-accent' : 'text-gray-600 hover:text-brand' ?> text-sm font-semibold transition">
-                    Investments
+                    Markets
                 </a>
 
                 <a href="<?= BASE_URL ?>/public/how-it-works.php"
@@ -84,7 +84,7 @@ $activePage = $activePage ?? '';
 
                         <a href="<?= BASE_URL ?>/public/investments.php"
                            class="px-3 py-3 rounded-lg text-sm font-semibold text-gray-700 hover:bg-canvas">
-                            Investments
+                            Markets
                         </a>
 
                         <a href="<?= BASE_URL ?>/public/how-it-works.php"

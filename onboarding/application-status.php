@@ -135,7 +135,7 @@ include ROOT_PATH . '/components/shared/head.php';
                 <!-- Step 4 -->
                 <div class="flex gap-4">
                     <div class="relative z-10 flex h-8 w-8 shrink-0 items-center justify-center rounded-full border border-gray-300 bg-white text-gray-400">
-                        <i class="fa-solid fa-shield-check text-xs"></i>
+                        <i class="fa-solid fa-shield-halved text-xs"></i>
                     </div>
 
                     <div class="flex-1">

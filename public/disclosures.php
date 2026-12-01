@@ -133,7 +133,7 @@ include ROOT_PATH . '/components/public/header.php';
                 </article>
 
                 <article class="rounded-2xl border border-border bg-white p-6">
-                    <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-purple-50 text-purple-600">
+                    <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-brand/10 text-brand">
                         <i class="fa-solid fa-coins"></i>
                     </div>
                     <h3 class="mt-4 text-lg font-semibold text-brand">
