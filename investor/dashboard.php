@@ -24,21 +24,43 @@ include ROOT_PATH . '/components/shared/head.php';
         <main class="px-4 py-6 pb-28 sm:px-6 lg:px-8 lg:pb-10">
 
             <!-- Welcome -->
-            <section class="mb-8 flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
-                <div>
-                    <h2 class="text-2xl font-bold tracking-tight text-gray-900">
-                        Good morning, John
-                    </h2>
-                    <p class="mt-1 text-sm text-gray-500">
-                        Here's what's happening with your investments today.
-                    </p>
-                </div>
+            <section class="relative mb-8 overflow-hidden rounded-2xl bg-brand shadow-sm">
 
-                <a href="<?= BASE_URL ?>/investor/investments.php"
-                   class="btn btn-accent inline-flex items-center justify-center gap-2">
-                    <i class="fa-solid fa-plus"></i>
-                    Explore Investments
-                </a>
+                <!-- Background photo -->
+                <img src="<?= ASSET_URL ?>/images/dashboard-welcome.jpg"
+                     alt=""
+                     aria-hidden="true"
+                     class="absolute inset-0 h-full w-full object-cover object-[center_50%] sm:left-auto sm:right-0 sm:w-[70%]">
+
+                <!-- Colour overlay: keeps the text readable and ties the photo to the brand -->
+                <div class="absolute inset-0 bg-gradient-to-r from-brand via-brand/85 to-brand/25 sm:via-brand/75 sm:to-brand/10"></div>
+
+                <div class="relative flex min-h-[210px] flex-col justify-center gap-6 px-6 py-8 sm:px-10">
+                    <div>
+                        <p class="text-xs font-semibold uppercase tracking-wider text-gold">
+                            Investor account
+                        </p>
+
+                        <h2 class="mt-2 text-2xl font-bold tracking-tight text-white sm:text-3xl">
+                            <span id="greetingText">Good morning</span>
+                            <i id="greetingIcon"
+                               class="fa-solid fa-sun ml-1 text-2xl text-gold transition-opacity duration-500"
+                               aria-hidden="true"></i><span>, John</span>
+                        </h2>
+
+                        <p class="mt-2 max-w-md text-sm leading-6 text-white/80">
+                            Here's what's happening with your investments today.
+                        </p>
+                    </div>
+
+                    <div>
+                        <a href="<?= BASE_URL ?>/investor/investments.php"
+                           class="inline-flex items-center justify-center gap-2 rounded-lg bg-gold px-5 py-3 text-sm font-semibold text-brand transition hover:bg-gold-light">
+                            <i class="fa-solid fa-plus"></i>
+                            Explore Investments
+                        </a>
+                    </div>
+                </div>
             </section>
 
             <!-- Demo notice -->
@@ -260,7 +282,7 @@ include ROOT_PATH . '/components/shared/head.php';
 
                         <div class="flex items-center justify-between">
                             <div class="flex items-center gap-2">
-                                <span class="h-3 w-3 rounded-sm bg-gold-light0"></span>
+                                <span class="h-3 w-3 rounded-sm bg-brand"></span>
                                 <span class="text-sm text-gray-600">Equities</span>
                             </div>
                             <span class="text-sm font-semibold text-gray-900">30%</span>
@@ -438,5 +460,49 @@ include ROOT_PATH . '/components/shared/head.php';
     <?php include ROOT_PATH . '/components/investor/bottom-nav.php'; ?>
 
 </div>
+
+<script>
+// Greeting + icon follow the visitor's local time of day and refresh every minute
+document.addEventListener('DOMContentLoaded', () => {
+    const text = document.getElementById('greetingText');
+    const icon = document.getElementById('greetingIcon');
+
+    if (!text || !icon) return;
+
+    const periods = [
+        // [first hour, greeting, icon, colour]
+        [5,  'Good morning',   'fa-sun',        'text-gold'],
+        [12, 'Good afternoon', 'fa-cloud-sun',  'text-gold'],
+        [17, 'Good evening',   'fa-cloud-moon', 'text-gold-light'],
+        [21, 'Good night',     'fa-moon',       'text-gold-light']
+    ];
+
+    function currentPeriod() {
+        const hour = new Date().getHours();
+
+        // 00:00 - 04:59 belongs to the night period that started the evening before
+        let match = periods[periods.length - 1];
+
+        periods.forEach((period) => {
+            if (hour >= period[0]) match = period;
+        });
+
+        return match;
+    }
+
+    function updateGreeting() {
+        const [, greeting, iconClass, colourClass] = currentPeriod();
+
+        if (text.textContent !== greeting) text.textContent = greeting;
+
+        icon.className = 'fa-solid ' + iconClass + ' ml-1 text-2xl ' + colourClass +
+            ' transition-opacity duration-500';
+        icon.setAttribute('title', greeting);
+    }
+
+    updateGreeting();
+    setInterval(updateGreeting, 60 * 1000);
+});
+</script>
 
 <?php include ROOT_PATH . '/components/shared/footer.php'; ?>
